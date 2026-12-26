@@ -1,4 +1,4 @@
-[Contents](../README.md)　 /　 [Detailed contents](../CONTENTS.md)
+[Book](../README.md) · [Contents](../CONTENTS.md) · [Offline edition](../README.md#take-the-picture-test-offline)
 
 # 14　Precision and recall
 
@@ -48,4 +48,4 @@ Lower the cutoff to 70. Which ID enters the queue? Recalculate both scores. Can 
 
 ---
 
-[Check your answer](../ANSWERS.md#answer-14)　 ·　 [Next → Reviewing a coding agent’s changes](15-permissions.md)
+[← Previous chapter](13-inventory.md) · [Check your answer](../ANSWERS.md#answer-14)　 ·　 [Next → Reviewing a coding agent’s changes](15-permissions.md)

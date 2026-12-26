@@ -1,4 +1,4 @@
-[Contents](../README.md)　 /　 [Detailed contents](../CONTENTS.md)
+[Book](../README.md) · [Contents](../CONTENTS.md) · [Offline edition](../README.md#take-the-picture-test-offline)
 
 # 8　Backfills and dependencies
 
@@ -57,4 +57,4 @@ Load Tuesday’s orders again and add a weather file. Can Tuesday publish?
 
 ---
 
-[Check your answer](../ANSWERS.md#answer-8)　 ·　 [Next → Partitioning and data skew](09-partitions.md)
+[← Previous chapter](07-replay.md) · [Check your answer](../ANSWERS.md#answer-8)　 ·　 [Next → Partitioning and data skew](09-partitions.md)

@@ -1,4 +1,4 @@
-[Contents](../README.md)　 /　 [Detailed contents](../CONTENTS.md)
+[Book](../README.md) · [Contents](../CONTENTS.md) · [Offline edition](../README.md#take-the-picture-test-offline)
 
 # 3　Run-length encoding
 
@@ -193,7 +193,7 @@ Draw twelve empty boxes. For each run, fill its interval with the referenced ima
 
 Try one more test. Swap the pictures for the middle two runs without changing their boundaries. Their lengths still sum to twelve. Coverage is perfect. Every reference resolves. Only a comparison with the original catches that you have replayed the wrong lesson.
 
-[Open the offline experiment](../experiment.html) by downloading the HTML and opening it in a browser. Change the sequence, scrub to a frame and adjust the metadata cost. The experiment also shows the first position lost by a distinct-only reconstruction.
+In the [offline reader](../README.md#take-the-picture-test-offline), choose **Frame experiment**. Change the sequence, scrub to a frame and adjust the metadata cost. The experiment also shows the first position lost by a distinct-only reconstruction.
 
 ## Exercises
 
@@ -208,4 +208,4 @@ An observation, an uninterrupted visit and a reusable asset answer different que
 
 ---
 
-[Check your answer](../ANSWERS.md#answer-3)　 ·　 [Next → Slowly changing dimensions](04-history.md)
+[← Previous chapter](02-cash.md) · [Check your answer](../ANSWERS.md#answer-3)　 ·　 [Next → Slowly changing dimensions](04-history.md)

@@ -1,4 +1,4 @@
-[Contents](../README.md)　 /　 [Detailed contents](../CONTENTS.md)
+[Book](../README.md) · [Contents](../CONTENTS.md) · [Offline edition](../README.md#take-the-picture-test-offline)
 
 # 13　Search results and inventory counts
 
@@ -72,4 +72,4 @@ The editor assigns F2 to Day 1. Predict both totals. Then imagine the loader rep
 
 ---
 
-[Check your answer](../ANSWERS.md#answer-13)　 ·　 [Next → Precision and recall](14-evaluation.md)
+[← Previous chapter](12-entities.md) · [Check your answer](../ANSWERS.md#answer-13)　 ·　 [Next → Precision and recall](14-evaluation.md)

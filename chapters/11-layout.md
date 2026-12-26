@@ -1,4 +1,4 @@
-[Contents](../README.md)　 /　 [Detailed contents](../CONTENTS.md)
+[Book](../README.md) · [Contents](../CONTENTS.md) · [Offline edition](../README.md#take-the-picture-test-offline)
 
 # 11　Document layout and OCR
 
@@ -45,4 +45,4 @@ The preview adds a margin of 20 pixels on the left. Which coordinates change?
 
 ---
 
-[Check your answer](../ANSWERS.md#answer-11)　 ·　 [Next → Matching supplier records](12-entities.md)
+[← Previous chapter](10-cost.md) · [Check your answer](../ANSWERS.md#answer-11)　 ·　 [Next → Matching supplier records](12-entities.md)

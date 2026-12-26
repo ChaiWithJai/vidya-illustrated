@@ -1,4 +1,4 @@
-[Contents](../README.md)　 /　 [Detailed contents](../CONTENTS.md)
+[Book](../README.md) · [Contents](../CONTENTS.md) · [Offline edition](../README.md#take-the-picture-test-offline)
 
 # 18　Measuring return visits
 
@@ -46,4 +46,4 @@ Add 100 new pairs today. What changes?
 
 ---
 
-[Check your answer](../ANSWERS.md#answer-18)
+[← Previous chapter](17-release.md) · [Check your answer](../ANSWERS.md#answer-18)

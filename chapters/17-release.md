@@ -1,4 +1,4 @@
-[Contents](../README.md)　 /　 [Detailed contents](../CONTENTS.md)
+[Book](../README.md) · [Contents](../CONTENTS.md) · [Offline edition](../README.md#take-the-picture-test-offline)
 
 # 17　Write, audit, publish
 
@@ -51,4 +51,4 @@ An engineer reuses ID 41 with different content. What catches it?
 
 ---
 
-[Check your answer](../ANSWERS.md#answer-17)　 ·　 [Next → Measuring return visits](18-feedback.md)
+[← Previous chapter](16-traces.md) · [Check your answer](../ANSWERS.md#answer-17)　 ·　 [Next → Measuring return visits](18-feedback.md)

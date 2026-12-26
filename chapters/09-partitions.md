@@ -1,4 +1,4 @@
-[Contents](../README.md)　 /　 [Detailed contents](../CONTENTS.md)
+[Book](../README.md) · [Contents](../CONTENTS.md) · [Offline edition](../README.md#take-the-picture-test-offline)
 
 # 9　Partitioning and data skew
 
@@ -45,4 +45,4 @@ Can you add per-shard distinct viewer counts?
 
 ---
 
-[Check your answer](../ANSWERS.md#answer-9)　 ·　 [Next → Query cost and pruning](10-cost.md)
+[← Previous chapter](08-backfills.md) · [Check your answer](../ANSWERS.md#answer-9)　 ·　 [Next → Query cost and pruning](10-cost.md)

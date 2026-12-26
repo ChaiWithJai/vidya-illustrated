@@ -1,4 +1,4 @@
-[Contents](../README.md)　 /　 [Detailed contents](../CONTENTS.md)
+[Book](../README.md) · [Contents](../CONTENTS.md) · [Offline edition](../README.md#take-the-picture-test-offline)
 
 # 5　Joining orders and payments
 
@@ -12,7 +12,7 @@ The café awards one point for every dollar of food and drink, including purchas
 
 **Which record would you ask to see before issuing a refund?**
 
-[Try the interactive receipt](../receipt.html) to inspect the records in your own order.
+In the [offline reader](../README.md#take-the-picture-test-offline), choose **Café receipt** to inspect the records in your own order.
 
 ## A split payment
 
@@ -79,4 +79,4 @@ Order 11 has one $10 soup and three payments of $2, $3 and $5. Predict the old e
 
 ---
 
-[Check your answer](../ANSWERS.md#answer-5)　 ·　 [Next → Event time and processing time](06-time.md)
+[← Previous chapter](04-history.md) · [Check your answer](../ANSWERS.md#answer-5)　 ·　 [Next → Event time and processing time](06-time.md)

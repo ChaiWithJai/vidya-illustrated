@@ -1,33 +1,48 @@
 # The Illustrated Analytics Engineer
 
-A customer buys $10 of food and earns points for $20. The cashier reaches for the refund button. What would you check first?
+Learn analytics engineering by solving 18 illustrated cases. Start here with one receipt. You can work it out without running SQL.
 
-![Mina’s receipt and rewards statement for the same order](figures/05-joins-1.svg)
+## Did you charge me twice?
 
-Mina paid $3 with a gift card and $7 by debit. The rewards export looks for every payment with the same order number. Follow the tea.
+Mina shows you her café receipt and her rewards app. The café gives one point per dollar. The cashier reaches for the refund button.
 
-![The tea finds both payments on order 9](figures/05-joins-2.svg)
+![Order 9 shows $4 for tea and $6 for cake. The rewards app shows $20 in eligible spending.](figures/05-joins-1.svg)
 
-How many times will the $6 cake earn points?
+**Would you issue a refund?** Pick the record you’d check first.
 
 <details>
-<summary>Follow the cake through the export</summary>
+<summary>Check what Mina paid</summary>
 
-![Each receipt line meets both payments](figures/05-joins-trace.svg)
-
-The cake earns 12 points. The tea earns 8. The register collected $10. Correct the points before reaching for the refund button.
+The register shows $3 from a gift card and $7 from a debit card. That accounts for the $10 on the receipt. There’s no evidence of a second charge. Where did the extra points come from?
 
 </details>
 
-**[Investigate the receipt](chapters/05-joins.md)** · [Read from the beginning](chapters/01-grain.md) · [Detailed contents](CONTENTS.md) · [Answers](ANSWERS.md)
+<details>
+<summary>Check how the café awarded points</summary>
 
-**[Download the illustrated reader](https://github.com/ChaiWithJai/vidya-illustrated/raw/refs/heads/main/reader.html)** and open the saved file in a browser. Choose **Picture test** to try the 18 cases before reading the chapters. Record a prediction or choose “I’m stuck” to see the next picture. You can export your notes. The reader sends nothing.
+The rewards program takes each item and looks up every payment with the same order number. Follow the tea.
 
-Each case includes a small dataset, a SQLite query and a change you can reason through on paper. [How to review the pictures](VISUAL_REVIEW.md)
+![The tea on order 9 finds two payments, P1 and P2.](figures/05-joins-2.svg)
 
-## Contents
+The program credits the full $4 each time it finds a match. **How many points does the $6 cake earn?**
 
-### I　Representing the world
+<details>
+<summary>Trace the cake</summary>
+
+![Both the tea and the cake match P1 and P2.](figures/05-joins-trace.svg)
+
+The cake earns 12 points. The tea earns 8. Correct the rewards balance. Refunding $10 would give Mina her lunch for free.
+
+</details>
+</details>
+
+**[Try the fix on two sandwiches that cost the same →](chapters/05-joins.md#two-sandwiches-at-the-same-price)**
+
+## Read the book
+
+[Start at chapter 1](chapters/01-grain.md) · [Detailed contents](CONTENTS.md) · [Answers](ANSWERS.md)
+
+### I　Modeling sales, payments and history
 
 1. [Fact tables and grain](chapters/01-grain.md)
 2. [Allocating cash to recordings](chapters/02-cash.md)
@@ -35,7 +50,7 @@ Each case includes a small dataset, a SQLite query and a change you can reason t
 4. [Slowly changing dimensions](chapters/04-history.md)
 5. [Joining orders and payments](chapters/05-joins.md)
 
-### II　Moving information
+### II　Running data pipelines
 
 6. [Event time and processing time](chapters/06-time.md)
 7. [Idempotent pipelines](chapters/07-replay.md)
@@ -43,28 +58,22 @@ Each case includes a small dataset, a SQLite query and a change you can reason t
 9. [Partitioning and data skew](chapters/09-partitions.md)
 10. [Query cost and pruning](chapters/10-cost.md)
 
-### III　Document processing and evaluation
+### III　Extracting, searching and checking data
 
 11. [Document layout and OCR](chapters/11-layout.md)
 12. [Matching supplier records](chapters/12-entities.md)
 13. [Search results and inventory counts](chapters/13-inventory.md)
 14. [Precision and recall](chapters/14-evaluation.md)
 
-### IV　Agent orchestration and verification
+### IV　Reviewing changes and measuring results
 
 15. [Reviewing a coding agent’s changes](chapters/15-permissions.md)
 16. [Reading a distributed trace](chapters/16-traces.md)
 17. [Write, audit, publish](chapters/17-release.md)
 18. [Measuring return visits](chapters/18-feedback.md)
 
-## Running the experiments
+## Take the picture test offline
 
-Download or clone this repository. Open [experiment.html](experiment.html) locally to change a frame sequence and inspect the reconstruction. GitHub shows the source when you click an HTML file.
+[Download the ZIP](https://github.com/ChaiWithJai/vidya-illustrated/archive/refs/heads/main.zip), extract it and open **reader.html** in a browser. Choose **Picture test** to predict the next step before seeing the explanation. The reader also includes the café and video experiments. Your notes stay in your browser unless you export them.
 
-Run `node check.mjs` with Node.js 24 to execute the SQL printed in the book against in-memory SQLite databases and check the local links. No credentials or package installation required.
-
-[Course references](SOURCES.md) · [Illustration notes](ILLUSTRATING.md) · [Editorial benchmark](BENCHMARK.md)
-
-## Rebuilding the reader
-
-After editing a chapter, run `python3 build_reader.py` from the book directory with `markdown-it-py` installed. It embeds the illustrations, exercises and answers in `reader.html`. The course references still require a connection. You can also open [the receipt exercise](receipt.html) on its own.
+[Course references](SOURCES.md) · [Maintaining the book](docs/README.md)

@@ -1,4 +1,4 @@
-[Contents](../README.md)　 /　 [Detailed contents](../CONTENTS.md)
+[Book](../README.md) · [Contents](../CONTENTS.md) · [Offline edition](../README.md#take-the-picture-test-offline)
 
 # 10　Query cost and pruning
 
@@ -47,4 +47,4 @@ Maintenance costs the equivalent of 120 MB scanned. When is the first net saving
 
 ---
 
-[Check your answer](../ANSWERS.md#answer-10)　 ·　 [Next → Document layout and OCR](11-layout.md)
+[← Previous chapter](09-partitions.md) · [Check your answer](../ANSWERS.md#answer-10)　 ·　 [Next → Document layout and OCR](11-layout.md)

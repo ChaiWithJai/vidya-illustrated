@@ -1,4 +1,4 @@
-[Contents](../README.md)　 /　 [Detailed contents](../CONTENTS.md)
+[Book](../README.md) · [Contents](../CONTENTS.md) · [Offline edition](../README.md#take-the-picture-test-offline)
 
 # 2　Allocating cash to recordings
 
@@ -54,4 +54,4 @@ Replace 3,200 cents with 3,201. Who gets the last penny?
 
 ---
 
-[Check your answer](../ANSWERS.md#answer-2)　 ·　 [Next → Run-length encoding](03-video.md)
+[← Previous chapter](01-grain.md) · [Check your answer](../ANSWERS.md#answer-2)　 ·　 [Next → Run-length encoding](03-video.md)

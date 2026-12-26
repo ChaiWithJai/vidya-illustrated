@@ -1,6 +1,8 @@
 # Detailed contents
 
-## I　Representing the world
+[Start with the café receipt](README.md) · [Answers](ANSWERS.md) · [Offline edition](README.md#take-the-picture-test-offline)
+
+## I　Modeling sales, payments and history
 
 1. [Fact tables and grain](chapters/01-grain.md)
    - [A sale at the bookshop](chapters/01-grain.md#a-sale-at-the-bookshop)
@@ -40,7 +42,7 @@
    - [One row per order](chapters/05-joins.md#one-row-per-order)
    - [One more customer](chapters/05-joins.md#one-more-customer)
 
-## II　Moving information
+## II　Running data pipelines
 
 6. [Event time and processing time](chapters/06-time.md)
    - [The sale after closing](chapters/06-time.md#the-sale-after-closing)
@@ -73,7 +75,7 @@
     - [Estimating bytes read](chapters/10-cost.md#estimating-bytes-read)
     - [Exercise](chapters/10-cost.md#exercise)
 
-## III　Document processing and evaluation
+## III　Extracting, searching and checking data
 
 11. [Document layout and OCR](chapters/11-layout.md)
     - [The right number in the wrong place](chapters/11-layout.md#the-right-number-in-the-wrong-place)
@@ -101,7 +103,7 @@
     - [Counting the outcomes](chapters/14-evaluation.md#counting-the-outcomes)
     - [Exercise](chapters/14-evaluation.md#exercise)
 
-## IV　Agent orchestration and verification
+## IV　Reviewing changes and measuring results
 
 15. [Reviewing a coding agent’s changes](chapters/15-permissions.md)
     - [The green check](chapters/15-permissions.md#the-green-check)

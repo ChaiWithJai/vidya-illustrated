@@ -26,23 +26,23 @@ The reference PDF has 479 embedded image placements across printed pages 1–220
 
 | Chapter | Figures |
 |---|---:|
-| [Fact tables and grain](chapters/01-grain.md) | 4 |
-| [Allocating cash to recordings](chapters/02-cash.md) | 3 |
-| [Run-length encoding](chapters/03-video.md) | 15 |
-| [Slowly changing dimensions](chapters/04-history.md) | 3 |
-| [Joining orders and payments](chapters/05-joins.md) | 5 |
-| [Event time and processing time](chapters/06-time.md) | 3 |
-| [Idempotent pipelines](chapters/07-replay.md) | 4 |
-| [Backfills and dependencies](chapters/08-backfills.md) | 4 |
-| [Partitioning and data skew](chapters/09-partitions.md) | 3 |
-| [Query cost and pruning](chapters/10-cost.md) | 3 |
-| [Document layout and OCR](chapters/11-layout.md) | 3 |
-| [Matching supplier records](chapters/12-entities.md) | 3 |
-| [Search results and inventory counts](chapters/13-inventory.md) | 5 |
-| [Precision and recall](chapters/14-evaluation.md) | 4 |
-| [Reviewing a coding agent’s changes](chapters/15-permissions.md) | 3 |
-| [Reading a distributed trace](chapters/16-traces.md) | 3 |
-| [Write, audit, publish](chapters/17-release.md) | 4 |
-| [Measuring return visits](chapters/18-feedback.md) | 3 |
+| [Fact tables and grain](../chapters/01-grain.md) | 4 |
+| [Allocating cash to recordings](../chapters/02-cash.md) | 3 |
+| [Run-length encoding](../chapters/03-video.md) | 15 |
+| [Slowly changing dimensions](../chapters/04-history.md) | 3 |
+| [Joining orders and payments](../chapters/05-joins.md) | 5 |
+| [Event time and processing time](../chapters/06-time.md) | 3 |
+| [Idempotent pipelines](../chapters/07-replay.md) | 4 |
+| [Backfills and dependencies](../chapters/08-backfills.md) | 4 |
+| [Partitioning and data skew](../chapters/09-partitions.md) | 3 |
+| [Query cost and pruning](../chapters/10-cost.md) | 3 |
+| [Document layout and OCR](../chapters/11-layout.md) | 3 |
+| [Matching supplier records](../chapters/12-entities.md) | 3 |
+| [Search results and inventory counts](../chapters/13-inventory.md) | 5 |
+| [Precision and recall](../chapters/14-evaluation.md) | 4 |
+| [Reviewing a coding agent’s changes](../chapters/15-permissions.md) | 3 |
+| [Reading a distributed trace](../chapters/16-traces.md) | 3 |
+| [Write, audit, publish](../chapters/17-release.md) | 4 |
+| [Measuring return visits](../chapters/18-feedback.md) | 3 |
 
 A useful reader test is to stop before the query and predict the next row. Then change one assumption. Ask the reader to point to the first part of the picture that changes and explain why.

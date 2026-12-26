@@ -1,4 +1,4 @@
-[Contents](../README.md)　 /　 [Detailed contents](../CONTENTS.md)
+[Book](../README.md) · [Contents](../CONTENTS.md) · [Offline edition](../README.md#take-the-picture-test-offline)
 
 # 4　Slowly changing dimensions
 
@@ -50,4 +50,4 @@ A correction adds Enterprise on day six. Which period must shrink?
 
 ---
 
-[Check your answer](../ANSWERS.md#answer-4)　 ·　 [Next → Joining orders and payments](05-joins.md)
+[← Previous chapter](03-video.md) · [Check your answer](../ANSWERS.md#answer-4)　 ·　 [Next → Joining orders and payments](05-joins.md)

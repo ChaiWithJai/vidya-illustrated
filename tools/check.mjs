@@ -3,14 +3,24 @@ import { readdirSync, readFileSync, existsSync } from 'node:fs'
 import { dirname, resolve } from 'node:path'
 import assert from 'node:assert/strict'
 
+import { fileURLToPath } from 'node:url'
+
+process.chdir(fileURLToPath(new URL('../', import.meta.url)))
 const read = path => readFileSync(path, 'utf8')
-const expected = JSON.parse(read('expected.json'))
-const trials = JSON.parse(read('picture_tests.json'))
+const expected = JSON.parse(read('tools/expected.json'))
+const trials = JSON.parse(read('tools/reader/picture_tests.json'))
 const reader = read('reader.html')
 assert.equal(trials.length, 18)
 assert(reader.includes('id="practice"'))
-const files = [...read('README.md').matchAll(/^\d+\. \[([^\]]+)\]\((chapters\/.+?)\)$/gm)]
+const files = [...read('CONTENTS.md').matchAll(/^\d+\. \[([^\]]+)\]\((chapters\/.+?)\)$/gm)]
 assert.equal(files.length, 18)
+assert.deepEqual(
+  [...read('README.md').matchAll(/^\d+\. \[([^\]]+)\]\((chapters\/.+?)\)$/gm)].map(m => m[0]),
+  files.map(m => m[0]),
+  'README and detailed contents must list the same chapters in order'
+)
+assert(!reader.includes('../README.md'), 'The offline reader must not depend on GitHub navigation')
+const used = new Set()
 assert.equal(expected.length, 18)
 for (const [i,[, title, path]] of files.entries()) {
   const chapter = read(path)
@@ -22,6 +32,7 @@ for (const [i,[, title, path]] of files.entries()) {
   assert(before >= 1 && before < after && after <= figures.length, path)
   assert(question && answer && reader.includes(question), path)
   for (const [,alt,svg] of figures) {
+    used.add(svg)
     assert(alt && reader.includes(Buffer.from(read(svg)).toString('base64')), svg)
   }
   const db = new DatabaseSync(':memory:')
@@ -30,7 +41,10 @@ for (const [i,[, title, path]] of files.entries()) {
   db.close()
   console.log(path, chapter.trim().split(/\s+/).length, 'words', chapter.match(/!\[/g).length, 'figures')
 }
-for (const folder of ['.', 'chapters']) {
+for (const file of readdirSync('figures').filter(f => f.endsWith('.svg'))) {
+  assert(used.has('figures/' + file), 'Unused illustration: ' + file)
+}
+for (const folder of ['.', 'chapters', 'docs']) {
   for (const file of readdirSync(folder).filter(f=>f.endsWith('.md'))) {
     const f = resolve(folder,file)
     for (const [,target] of read(f).matchAll(/(?:\]\(|src=")([^")]+)/g)) {

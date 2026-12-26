@@ -1,4 +1,4 @@
-[Contents](../README.md)　 /　 [Detailed contents](../CONTENTS.md)
+[Book](../README.md) · [Contents](../CONTENTS.md) · [Offline edition](../README.md#take-the-picture-test-offline)
 
 # 15　Reviewing a coding agent’s changes
 
@@ -48,4 +48,4 @@ The agent edits only the test, replacing its assertion with true. What catches t
 
 ---
 
-[Check your answer](../ANSWERS.md#answer-15)　 ·　 [Next → Reading a distributed trace](16-traces.md)
+[← Previous chapter](14-evaluation.md) · [Check your answer](../ANSWERS.md#answer-15)　 ·　 [Next → Reading a distributed trace](16-traces.md)

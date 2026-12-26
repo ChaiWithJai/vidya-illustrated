@@ -1,4 +1,4 @@
-[Contents](../README.md)　 /　 [Detailed contents](../CONTENTS.md)
+[Book](../README.md) · [Contents](../CONTENTS.md) · [Offline edition](../README.md#take-the-picture-test-offline)
 
 # 16　Reading a distributed trace
 
@@ -45,4 +45,4 @@ Restore the original search time of 600 ms. Now let the lookup end at 500 ms. Ho
 
 ---
 
-[Check your answer](../ANSWERS.md#answer-16)　 ·　 [Next → Write, audit, publish](17-release.md)
+[← Previous chapter](15-permissions.md) · [Check your answer](../ANSWERS.md#answer-16)　 ·　 [Next → Write, audit, publish](17-release.md)

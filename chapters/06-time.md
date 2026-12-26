@@ -1,4 +1,4 @@
-[Contents](../README.md)　 /　 [Detailed contents](../CONTENTS.md)
+[Book](../README.md) · [Contents](../CONTENTS.md) · [Offline edition](../README.md#take-the-picture-test-offline)
 
 # 6　Event time and processing time
 
@@ -46,4 +46,4 @@ A 48-hour repair window closes before this device reconnects. How do you preserv
 
 ---
 
-[Check your answer](../ANSWERS.md#answer-6)　 ·　 [Next → Idempotent pipelines](07-replay.md)
+[← Previous chapter](05-joins.md) · [Check your answer](../ANSWERS.md#answer-6)　 ·　 [Next → Idempotent pipelines](07-replay.md)

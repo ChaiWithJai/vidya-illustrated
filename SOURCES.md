@@ -10,8 +10,6 @@ Vidya’s course MCP helped locate the following teaching moments. The prose, st
 
 [Aditya Bhargava’s Grokking Algorithms](https://www.manning.com/books/grokking-algorithms) inspired the illustrated teaching format. This independent project contains no pages or drawings from the book.
 
-[Back to the book](README.md)
-
 ## Further course connections
 
 The chapters use teaching analogies and synthetic fixtures. The video sequence, storage arithmetic and code are independent experiments. The peer example concerns timestamp identity. The following links describe related material and checks.
@@ -26,3 +24,5 @@ The chapters use teaching analogies and synthetic fixtures. The video sequence, 
 - **Chapter 18** · Peer return-window logic. Exclude same-day jumps and separate pending pairs. [Reviewed SQL, lines 47–88](https://github.com/ChaiWithJai/video-lessons-playbook/blob/da36488aa9c4a425e0d5e030c03d3734984dc1b6/scripts/portfolio/returns/macros/reference.sql#L47-L88) · [Walkthrough at 00:36](https://chaiwithjai.com/watch/1c92cb3f72fe43a6702c5dd3/890518765fe2eb9890759e528ca05a6654f81df4ce674c3b2e60afe1db2d9a3d/1d5541d2af36915a21a6b1ce).
 
 Chapters 1, 5, 6, 9 and 12 are additional original worked examples.
+
+[Back to the book](README.md)

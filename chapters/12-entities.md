@@ -1,4 +1,4 @@
-[Contents](../README.md)　 /　 [Detailed contents](../CONTENTS.md)
+[Book](../README.md) · [Contents](../CONTENTS.md) · [Offline edition](../README.md#take-the-picture-test-offline)
 
 # 12　Matching supplier records
 
@@ -45,4 +45,4 @@ Add a document with a nonexistent vendor ID. How can you see zero?
 
 ---
 
-[Check your answer](../ANSWERS.md#answer-12)　 ·　 [Next → Search results and inventory counts](13-inventory.md)
+[← Previous chapter](11-layout.md) · [Check your answer](../ANSWERS.md#answer-12)　 ·　 [Next → Search results and inventory counts](13-inventory.md)

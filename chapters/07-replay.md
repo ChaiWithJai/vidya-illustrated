@@ -1,4 +1,4 @@
-[Contents](../README.md)　 /　 [Detailed contents](../CONTENTS.md)
+[Book](../README.md) · [Contents](../CONTENTS.md) · [Offline edition](../README.md#take-the-picture-test-offline)
 
 # 7　Idempotent pipelines
 
@@ -57,4 +57,4 @@ The retry says $11 instead. Should it win?
 
 ---
 
-[Check your answer](../ANSWERS.md#answer-7)　 ·　 [Next → Backfills and dependencies](08-backfills.md)
+[← Previous chapter](06-time.md) · [Check your answer](../ANSWERS.md#answer-7)　 ·　 [Next → Backfills and dependencies](08-backfills.md)
