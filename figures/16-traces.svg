@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="218" viewBox="0 0 840 218" role="img">
+<title>Overlapping spans</title>
+<rect width="840" height="218" rx="12" fill="#fff9ee"/>
+<text x="24" y="53" text-anchor="start" font-size="20" font-family="sans-serif" fill="#202839">Request</text>
+<rect x="150" y="23" width="630" height="39" rx="6" fill="#a8dfd0" stroke="#202839" stroke-width="1.5"/>
+<text x="465" y="50" text-anchor="middle" font-size="19" font-family="sans-serif" fill="#202839">900 ms</text>
+<text x="24" y="116" text-anchor="start" font-size="20" font-family="sans-serif" fill="#202839">Search</text>
+<rect x="150" y="86" width="420" height="39" rx="6" fill="#ffc697" stroke="#202839" stroke-width="1.5"/>
+<text x="360" y="113" text-anchor="middle" font-size="19" font-family="sans-serif" fill="#202839">600 ms</text>
+<text x="24" y="179" text-anchor="start" font-size="20" font-family="sans-serif" fill="#202839">Lookup</text>
+<rect x="360" y="149" width="280" height="39" rx="6" fill="#d1c5ed" stroke="#202839" stroke-width="1.5"/>
+<text x="500" y="176" text-anchor="middle" font-size="19" font-family="sans-serif" fill="#202839">400 ms</text>
+<path d="M360 80 V194 M570 80 V194" stroke="#a83b20" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

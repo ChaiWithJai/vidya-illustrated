@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="218" viewBox="0 0 840 218" role="img">
+<title>Testing the wrong revision</title>
+<rect width="840" height="218" rx="12" fill="#fff9ee"/>
+<rect x="36" y="76" width="212" height="62" rx="6" fill="#a8dfd0" stroke="#202839" stroke-width="1.5"/>
+<text x="142" y="115" text-anchor="middle" font-size="21" font-family="sans-serif" fill="#202839">Stage 41</text>
+<path d="M256 106 C279.5 106 279.5 106 303 106 m-9 -5 l9 5 -9 5" stroke="#202839" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="311" y="76" width="212" height="62" rx="6" fill="#ffc697" stroke="#202839" stroke-width="1.5"/>
+<text x="417" y="115" text-anchor="middle" font-size="21" font-family="sans-serif" fill="#202839">Audit 41</text>
+<path d="M531 106 C554.5 106 554.5 106 578 106 m-9 -5 l9 5 -9 5" stroke="#202839" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="586" y="76" width="212" height="62" rx="6" fill="#d1c5ed" stroke="#202839" stroke-width="1.5"/>
+<text x="692" y="115" text-anchor="middle" font-size="21" font-family="sans-serif" fill="#202839">Current 42</text>
+</svg>

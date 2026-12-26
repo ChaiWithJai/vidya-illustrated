@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="260" viewBox="0 0 840 260" role="img">
+<title>Two histories become the same set</title>
+<rect width="840" height="260" rx="12" fill="#fff9ee"/>
+<rect x="32" y="43" width="37" height="46" rx="6" fill="#a8dfd0" stroke="#202839" stroke-width="1.5"/>
+<text x="50.5" y="74" text-anchor="middle" font-size="22" font-family="sans-serif" fill="#202839">A</text>
+<rect x="72" y="43" width="37" height="46" rx="6" fill="#a8dfd0" stroke="#202839" stroke-width="1.5"/>
+<text x="90.5" y="74" text-anchor="middle" font-size="22" font-family="sans-serif" fill="#202839">A</text>
+<rect x="112" y="43" width="37" height="46" rx="6" fill="#a8dfd0" stroke="#202839" stroke-width="1.5"/>
+<text x="130.5" y="74" text-anchor="middle" font-size="22" font-family="sans-serif" fill="#202839">A</text>
+<rect x="152" y="43" width="37" height="46" rx="6" fill="#a8dfd0" stroke="#202839" stroke-width="1.5"/>
+<text x="170.5" y="74" text-anchor="middle" font-size="22" font-family="sans-serif" fill="#202839">A</text>
+<rect x="192" y="43" width="37" height="46" rx="6" fill="#ffc697" stroke="#202839" stroke-width="1.5"/>
+<text x="210.5" y="74" text-anchor="middle" font-size="22" font-family="sans-serif" fill="#202839">B</text>
+<rect x="232" y="43" width="37" height="46" rx="6" fill="#ffc697" stroke="#202839" stroke-width="1.5"/>
+<text x="250.5" y="74" text-anchor="middle" font-size="22" font-family="sans-serif" fill="#202839">B</text>
+<rect x="272" y="43" width="37" height="46" rx="6" fill="#ffc697" stroke="#202839" stroke-width="1.5"/>
+<text x="290.5" y="74" text-anchor="middle" font-size="22" font-family="sans-serif" fill="#202839">B</text>
+<rect x="312" y="43" width="37" height="46" rx="6" fill="#d1c5ed" stroke="#202839" stroke-width="1.5"/>
+<text x="330.5" y="74" text-anchor="middle" font-size="22" font-family="sans-serif" fill="#202839">C</text>
+<rect x="352" y="43" width="37" height="46" rx="6" fill="#d1c5ed" stroke="#202839" stroke-width="1.5"/>
+<text x="370.5" y="74" text-anchor="middle" font-size="22" font-family="sans-serif" fill="#202839">C</text>
+<rect x="392" y="43" width="37" height="46" rx="6" fill="#a8dfd0" stroke="#202839" stroke-width="1.5"/>
+<text x="410.5" y="74" text-anchor="middle" font-size="22" font-family="sans-serif" fill="#202839">A</text>
+<rect x="432" y="43" width="37" height="46" rx="6" fill="#a8dfd0" stroke="#202839" stroke-width="1.5"/>
+<text x="450.5" y="74" text-anchor="middle" font-size="22" font-family="sans-serif" fill="#202839">A</text>
+<rect x="472" y="43" width="37" height="46" rx="6" fill="#a8dfd0" stroke="#202839" stroke-width="1.5"/>
+<text x="490.5" y="74" text-anchor="middle" font-size="22" font-family="sans-serif" fill="#202839">A</text>
+<rect x="32" y="153" width="37" height="46" rx="6" fill="#a8dfd0" stroke="#202839" stroke-width="1.5"/>
+<text x="50.5" y="184" text-anchor="middle" font-size="22" font-family="sans-serif" fill="#202839">A</text>
+<rect x="72" y="153" width="37" height="46" rx="6" fill="#ffc697" stroke="#202839" stroke-width="1.5"/>
+<text x="90.5" y="184" text-anchor="middle" font-size="22" font-family="sans-serif" fill="#202839">B</text>
+<rect x="112" y="153" width="37" height="46" rx="6" fill="#d1c5ed" stroke="#202839" stroke-width="1.5"/>
+<text x="130.5" y="184" text-anchor="middle" font-size="22" font-family="sans-serif" fill="#202839">C</text>
+<rect x="152" y="153" width="37" height="46" rx="6" fill="#a8dfd0" stroke="#202839" stroke-width="1.5"/>
+<text x="170.5" y="184" text-anchor="middle" font-size="22" font-family="sans-serif" fill="#202839">A</text>
+<rect x="192" y="153" width="37" height="46" rx="6" fill="#ffc697" stroke="#202839" stroke-width="1.5"/>
+<text x="210.5" y="184" text-anchor="middle" font-size="22" font-family="sans-serif" fill="#202839">B</text>
+<rect x="232" y="153" width="37" height="46" rx="6" fill="#d1c5ed" stroke="#202839" stroke-width="1.5"/>
+<text x="250.5" y="184" text-anchor="middle" font-size="22" font-family="sans-serif" fill="#202839">C</text>
+<rect x="272" y="153" width="37" height="46" rx="6" fill="#a8dfd0" stroke="#202839" stroke-width="1.5"/>
+<text x="290.5" y="184" text-anchor="middle" font-size="22" font-family="sans-serif" fill="#202839">A</text>
+<rect x="312" y="153" width="37" height="46" rx="6" fill="#ffc697" stroke="#202839" stroke-width="1.5"/>
+<text x="330.5" y="184" text-anchor="middle" font-size="22" font-family="sans-serif" fill="#202839">B</text>
+<rect x="352" y="153" width="37" height="46" rx="6" fill="#d1c5ed" stroke="#202839" stroke-width="1.5"/>
+<text x="370.5" y="184" text-anchor="middle" font-size="22" font-family="sans-serif" fill="#202839">C</text>
+<rect x="392" y="153" width="37" height="46" rx="6" fill="#a8dfd0" stroke="#202839" stroke-width="1.5"/>
+<text x="410.5" y="184" text-anchor="middle" font-size="22" font-family="sans-serif" fill="#202839">A</text>
+<rect x="432" y="153" width="37" height="46" rx="6" fill="#ffc697" stroke="#202839" stroke-width="1.5"/>
+<text x="450.5" y="184" text-anchor="middle" font-size="22" font-family="sans-serif" fill="#202839">B</text>
+<rect x="472" y="153" width="37" height="46" rx="6" fill="#d1c5ed" stroke="#202839" stroke-width="1.5"/>
+<text x="490.5" y="184" text-anchor="middle" font-size="22" font-family="sans-serif" fill="#202839">C</text>
+<path d="M517 66 C569.5 66 569.5 103 622 103 m-9 -5 l9 5 -9 5" stroke="#202839" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M517 175 C569.5 175 569.5 126 622 126 m-9 -5 l9 5 -9 5" stroke="#202839" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="630" y="91" width="54" height="46" rx="6" fill="#a8dfd0" stroke="#202839" stroke-width="1.5"/>
+<text x="657" y="122" text-anchor="middle" font-size="22" font-family="sans-serif" fill="#202839">A</text>
+<rect x="687" y="91" width="54" height="46" rx="6" fill="#ffc697" stroke="#202839" stroke-width="1.5"/>
+<text x="714" y="122" text-anchor="middle" font-size="22" font-family="sans-serif" fill="#202839">B</text>
+<rect x="744" y="91" width="54" height="46" rx="6" fill="#d1c5ed" stroke="#202839" stroke-width="1.5"/>
+<text x="771" y="122" text-anchor="middle" font-size="22" font-family="sans-serif" fill="#202839">C</text>
+<text x="420" y="237" text-anchor="middle" font-size="22" font-family="sans-serif" fill="#a83b20">Could you tell which history came first?</text>
+</svg>

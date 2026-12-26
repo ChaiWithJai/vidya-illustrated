@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="218" viewBox="0 0 840 218" role="img">
+<title>Sales at three grains</title>
+<rect width="840" height="218" rx="12" fill="#fff9ee"/>
+<rect x="36" y="45" width="212" height="62" rx="6" fill="#a8dfd0" stroke="#202839" stroke-width="1.5"/>
+<text x="142" y="77" text-anchor="middle" font-size="21" font-family="sans-serif" fill="#202839">Receipt 17</text>
+<path d="M256 106 C279.5 106 279.5 106 303 106 m-9 -5 l9 5 -9 5" stroke="#202839" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="311" y="6" width="212" height="62" rx="6" fill="#ffc697" stroke="#202839" stroke-width="1.5"/>
+<text x="417" y="45" text-anchor="middle" font-size="21" font-family="sans-serif" fill="#202839">2 × Atlas</text>
+<rect x="311" y="77" width="212" height="62" rx="6" fill="#ffc697" stroke="#202839" stroke-width="1.5"/>
+<text x="417" y="116" text-anchor="middle" font-size="21" font-family="sans-serif" fill="#202839">1 × Maps</text>
+<path d="M531 106 C554.5 106 554.5 106 578 106 m-9 -5 l9 5 -9 5" stroke="#202839" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="586" y="6" width="212" height="62" rx="6" fill="#d1c5ed" stroke="#202839" stroke-width="1.5"/>
+<text x="692" y="45" text-anchor="middle" font-size="21" font-family="sans-serif" fill="#202839">1 payment</text>
+<rect x="586" y="77" width="212" height="62" rx="6" fill="#d1c5ed" stroke="#202839" stroke-width="1.5"/>
+<text x="692" y="116" text-anchor="middle" font-size="21" font-family="sans-serif" fill="#202839">2 lines</text>
+<rect x="586" y="148" width="212" height="62" rx="6" fill="#d1c5ed" stroke="#202839" stroke-width="1.5"/>
+<text x="692" y="187" text-anchor="middle" font-size="21" font-family="sans-serif" fill="#202839">3 books</text>
+</svg>

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Run-length encoding · Vidya</title>
+<style>
+body{background:#fff9ee;color:#202839;margin:5vh auto;width:90%;max-width:880px;font:18px/1.55 system-ui}h1{font:2em Georgia}label{display:block;margin:1em 0}input,button{font:inherit;max-width:92%;padding:.35em}input[type=number]{width:5em}input[type=range]{width:100%}#bars{display:flex}#bars span{text-align:center;overflow:hidden;border:1px solid;border-radius:5px}#bars .here{outline:3px solid #a83b20;outline-offset:1px}#stats{color:#12675f;font-weight:bold}button{border:1px solid;border-radius:6px;background:white}output{font-family:monospace;overflow-wrap:anywhere}
+</style>
+<main>
+<h1>How many visits?</h1>
+<label>Frames · one letter per sample<br><input id="seq" maxlength="24" value="AAAABBBCCAAA"></label>
+<button id="repeat">Hold a slide</button> <button id="blink">Blink a cursor</button> <button id="motion">Change every frame</button>
+<p id="stats"></p><div id="bars"></div>
+<label>Seek to a frame <input id="seek" type="range" min="1" max="12" value="11"></label>
+<p id="position"></p>
+<label>Bytes per picture <input id="bytes" type="number" min="1" max="10000000" value="100"></label>
+<label>Bytes per run <input id="meta" type="number" min="0" max="10000000" value="10"></label>
+<p id="bill"></p><output id="audit" aria-live="polite"></output>
+</main>
+<script>
+const $=id=>document.getElementById(id)
+function render(){
+ const s=$('seq').value.toUpperCase().replaceAll(' ','')
+ for(const id of ['bars','stats','position','bill','audit'])$(id).replaceChildren()
+ if(!/^[A-Z]{1,24}$/.test(s)||!$('bytes').validity.valid||!$('meta').validity.valid||!$('bytes').value||!$('meta').value){$('audit').textContent='Enter letters A–Z and valid whole-byte costs.';return}
+ const runs=[],assets=[...new Set(s)]
+ for(const key of s){if(runs.at(-1)?.key===key)runs.at(-1).length++;else runs.push({key,length:1})}
+ $('seek').max=s.length
+ const frame=Number($('seek').value)
+ let start=1
+ for(const {key,length} of runs){
+  const el=document.createElement('span')
+  el.style.flex=length+' 1 0'
+  el.style.background=['#a8dfd0','#ffc697','#d1c5ed','#f7e8c6'][assets.indexOf(key)%4]
+  el.textContent=key
+  if(start<=frame&&frame<start+length){el.className='here';$('position').textContent='Frame '+frame+' falls in ['+start+', '+(start+length)+'). Display '+key+'.'}
+  $('bars').append(el);start+=length
+ }
+ $('stats').textContent=s.length+' frames · '+runs.length+' runs · '+assets.length+' pictures'
+ const raw=s.length*Number($('bytes').value),encoded=assets.length*Number($('bytes').value)+runs.length*Number($('meta').value)
+ $('bill').textContent='Raw '+raw+' B · Encoded '+encoded+' B · '+Math.abs(raw-encoded)+' B '+(raw>=encoded?'saved':'extra')
+ const decoded=runs.map(r=>r.key.repeat(r.length)).join('')
+ const loss=[...s].findIndex((v,i)=>v!==assets[i])
+ $('audit').textContent='Rebuilt '+decoded+' · '+(decoded===s?'Exact match':'Mismatch')+'. Reading each distinct image once '+(loss<0?'works for this input.':'first fails at frame '+(loss+1)+'.')
+}
+for(const [id,s] of Object.entries({repeat:'AAAAAAAAAAAA',blink:'ABABABABABAB',motion:'ABCDEFGHIJKL'}))$(id).onclick=()=>{$('seq').value=s;render()}
+document.addEventListener('input',render);render()
+</script>
+</html>

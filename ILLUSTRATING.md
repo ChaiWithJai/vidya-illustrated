@@ -10,9 +10,11 @@ Start with one surprising number. Pip has three deliveries and only two bills. C
 
 ![Three deliveries resolve to two distinct supplier invoices](images/invoice.svg)
 
-### Cover production
+### First-edition cover production
 
-Original illustration generated with OpenAI’s built-in image tool. The five diagrams are editable SVGs. Their labels and counts were authored separately.
+[Original cover](images/cover.png)
+
+Original illustration generated with OpenAI’s built-in image tool. The diagrams are editable SVGs. Their labels and counts were authored separately.
 
 <details>
 <summary>Cover prompt</summary>

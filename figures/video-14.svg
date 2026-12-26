@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="260" viewBox="0 0 840 260" role="img">
+<title>Two source timestamps, one display label</title>
+<rect width="840" height="260" rx="12" fill="#fff9ee"/>
+<text x="179" y="76" text-anchor="middle" font-size="24" font-family="sans-serif" fill="#202839">12.0416 seconds</text>
+<text x="179" y="178" text-anchor="middle" font-size="24" font-family="sans-serif" fill="#202839">12.0424 seconds</text>
+<path d="M305 68 C393.5 68 393.5 105 482 105 m-9 -5 l9 5 -9 5" stroke="#202839" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M305 169 C393.5 169 393.5 137 482 137 m-9 -5 l9 5 -9 5" stroke="#202839" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="495" y="84" width="290" height="78" rx="6" fill="#ffc697" stroke="#202839" stroke-width="1.5"/>
+<text x="640" y="133" text-anchor="middle" font-size="28" font-family="sans-serif" fill="#202839">12.042 s</text>
+<text x="420" y="230" text-anchor="middle" font-size="22" font-family="sans-serif" fill="#202839">Keep both source ticks before rounding.</text>
+</svg>

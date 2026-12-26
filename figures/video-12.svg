@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="260" viewBox="0 0 840 260" role="img">
+<title>Almost equal pixels, opposite meaning</title>
+<rect width="840" height="260" rx="12" fill="#fff9ee"/>
+<rect x="95" y="46" width="218" height="126" rx="6" fill="#fffefa" stroke="#202839" stroke-width="1.5"/>
+<rect x="95" y="46" width="218" height="25" rx="6" fill="#ffc697" stroke="#202839" stroke-width="1.5"/>
+<text x="111" y="106" text-anchor="start" font-size="20" font-family="monospace" fill="#202839">SELECT *</text>
+<text x="111" y="134" text-anchor="start" font-size="20" font-family="monospace" fill="#202839">FROM sales</text>
+<text x="111" y="159" text-anchor="start" font-size="20" font-family="monospace" fill="#a83b20">WHERE x > 1</text>
+<rect x="534" y="46" width="218" height="126" rx="6" fill="#fffefa" stroke="#202839" stroke-width="1.5"/>
+<rect x="534" y="46" width="218" height="25" rx="6" fill="#d1c5ed" stroke="#202839" stroke-width="1.5"/>
+<text x="550" y="106" text-anchor="start" font-size="20" font-family="monospace" fill="#202839">SELECT *</text>
+<text x="550" y="134" text-anchor="start" font-size="20" font-family="monospace" fill="#202839">FROM sales</text>
+<text x="550" y="159" text-anchor="start" font-size="20" font-family="monospace" fill="#a83b20">WHERE x &lt; 1</text>
+<text x="420" y="120" text-anchor="middle" font-size="26" font-family="sans-serif" fill="#202839">vs.</text>
+<text x="203" y="218" text-anchor="middle" font-size="23" font-family="sans-serif" fill="#12675f">x = 2 passes</text>
+<text x="643" y="218" text-anchor="middle" font-size="23" font-family="sans-serif" fill="#a83b20">x = 2 fails</text>
+</svg>

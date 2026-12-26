@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="260" viewBox="0 0 840 260" role="img">
+<title>Time between samples</title>
+<rect width="840" height="260" rx="12" fill="#fff9ee"/>
+<text x="75" y="61" text-anchor="middle" font-size="22" font-family="sans-serif" fill="#202839">A</text>
+<text x="183" y="61" text-anchor="middle" font-size="22" font-family="sans-serif" fill="#202839">B</text>
+<text x="732" y="61" text-anchor="middle" font-size="22" font-family="sans-serif" fill="#202839">C</text>
+<rect x="75" y="83" width="108" height="54" rx="0" fill="#a8dfd0" stroke="#202839" stroke-width="1.5"/>
+<rect x="183" y="83" width="549" height="54" rx="0" fill="#ffc697" stroke="#202839" stroke-width="1.5"/>
+<text x="129" y="118" text-anchor="middle" font-size="19" font-family="sans-serif" fill="#202839">40 ms</text>
+<text x="453" y="118" text-anchor="middle" font-size="22" font-family="sans-serif" fill="#202839">200 ms</text>
+<text x="75" y="168" text-anchor="middle" font-size="22" font-family="sans-serif" fill="#202839">0</text>
+<text x="183" y="168" text-anchor="middle" font-size="22" font-family="sans-serif" fill="#202839">40</text>
+<text x="732" y="168" text-anchor="middle" font-size="22" font-family="sans-serif" fill="#202839">240</text>
+<text x="410" y="222" text-anchor="middle" font-size="22" font-family="sans-serif" fill="#202839">The final duration needs an end time.</text>
+</svg>

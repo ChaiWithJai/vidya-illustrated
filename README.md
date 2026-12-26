@@ -1,26 +1,51 @@
-# Vidya Illustrated
-## Where did the rows go?
+# The Illustrated Analytics Engineer
 
-A small picture book about analytics engineering. Five mysteries, a pocketful of SQL, and a mouse who insists on counting everything twice.
+*How data becomes information, how information gets lost, and how to build systems you can check.*
 
-<p align="center"><img src="images/cover.png" width="590" alt="A mouse inspects a ticket counter while an orange ticket escapes."></p>
+Two recordings can show the same three pictures in different orders. If all you saved was a list of pictures, could you tell which recording a student watched?
 
-**Start with [the missing FAQs](chapters/01-faq.md).** Guess the answer before you scroll. Every chapter has a drawing, a tiny dataset, a runnable query and a twist.
+**[Start with run-length encoding](chapters/03-video.md)** · [Detailed contents](CONTENTS.md) · [Answers to exercises](ANSWERS.md)
 
-| Mystery | What you’ll learn | Take it further |
-|---|---|---|
-| [01 · Where did the FAQs go?](chapters/01-faq.md) | Filters and missing groups | Reconcile a semantic metric |
-| [02 · Who got paid in June?](chapters/02-cash.md) | Fact grain and allocation | Practice a modeling interview |
-| [03 · Did the editor blink?](chapters/03-video.md) | Identity and rounding | Design a replay check |
-| [04 · The invoice that came back](chapters/04-invoice.md) | Composite keys and idempotency | Specify a dbt test |
-| [05 · Is Tuesday ready?](chapters/05-airflow.md) | Freshness and dependencies | Plan a safe backfill |
+![The same three images can describe two different histories.](figures/video-04.svg)
 
-### Run all five experiments
+This working edition contains one full chapter and seventeen short worked lessons. Each includes a runnable SQL example. The cases use small synthetic datasets so you can trace the result on paper.
 
-With Node.js 24 installed, run `node check.mjs`. It extracts the SQL from the chapters and checks the answers in memory with SQLite. No account, packages or warehouse required. The examples use synthetic data. They illustrate concepts without reproducing cloud infrastructure.
+# Contents
 
-### Use this as a kata
+## I　Representing the world
 
-Spend 25 minutes on one case. Give yourself three minutes to ask a clarifying question, seven to draw the rows, ten to change the query and five to solve the twist without hints. For a longer session, swap diagrams with a partner and ask them to break your assumptions.
+1. [Fact tables and grain](chapters/01-grain.md)
+2. [Many-to-many relationships](chapters/02-cash.md)
+3. [Run-length encoding](chapters/03-video.md)
+4. [Slowly changing dimensions](chapters/04-history.md)
+5. [Join cardinality](chapters/05-joins.md)
 
-[How to illustrate a chapter](ILLUSTRATING.md) · [Course notes and provenance](SOURCES.md) · [Vidya Library](https://chaiwithjai.com/vidya)
+## II　Moving information
+
+6. [Event time and processing time](chapters/06-time.md)
+7. [Idempotent pipelines](chapters/07-replay.md)
+8. [Backfills and dependencies](chapters/08-backfills.md)
+9. [Partitioning and data skew](chapters/09-partitions.md)
+10. [Query cost and pruning](chapters/10-cost.md)
+
+## III　Document processing and evaluation
+
+11. [Document layout and OCR](chapters/11-layout.md)
+12. [Entity resolution](chapters/12-entities.md)
+13. [Retrieval and aggregation](chapters/13-inventory.md)
+14. [Precision and recall](chapters/14-evaluation.md)
+
+## IV　Agent orchestration and verification
+
+15. [Agent permissions](chapters/15-permissions.md)
+16. [Distributed tracing](chapters/16-traces.md)
+17. [Write-audit-publish](chapters/17-release.md)
+18. [Feedback and evaluation bias](chapters/18-feedback.md)
+
+## Running the experiments
+
+Download or clone this repository. Open [experiment.html](experiment.html) locally to change a frame sequence and inspect the reconstruction. GitHub shows the source when you click an HTML file.
+
+Run `node check.mjs` with Node.js 24 to execute the SQL printed in the book against in-memory SQLite databases and check the local links. No credentials or package installation required.
+
+[Course references](SOURCES.md) · [Illustration notes](ILLUSTRATING.md) · [Editorial benchmark](BENCHMARK.md)

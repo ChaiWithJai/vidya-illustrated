@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="260" viewBox="0 0 840 260" role="img">
+<title>Compare the cost of three timelines</title>
+<rect width="840" height="260" rx="12" fill="#fff9ee"/>
+<text x="35" y="55" text-anchor="start" font-size="20" font-family="sans-serif" fill="#202839">Lecture</text>
+<rect x="150" y="32" width="3.68" height="27" rx="0" fill="#a8dfd0" stroke="#202839" stroke-width="1.5"/>
+<rect x="153.68" y="32" width="0.45999999999999996" height="27" rx="0" fill="#ffc697" stroke="#202839" stroke-width="1.5"/>
+<text x="790" y="54" text-anchor="end" font-size="19" font-family="sans-serif" fill="#202839">9 units</text>
+<text x="35" y="120" text-anchor="start" font-size="20" font-family="sans-serif" fill="#202839">Typing</text>
+<rect x="150" y="97" width="82.8" height="27" rx="0" fill="#a8dfd0" stroke="#202839" stroke-width="1.5"/>
+<rect x="232.8" y="97" width="9.2" height="27" rx="0" fill="#ffc697" stroke="#202839" stroke-width="1.5"/>
+<text x="790" y="119" text-anchor="end" font-size="19" font-family="sans-serif" fill="#202839">200 units</text>
+<text x="35" y="185" text-anchor="start" font-size="20" font-family="sans-serif" fill="#202839">Motion</text>
+<rect x="150" y="162" width="460" height="27" rx="0" fill="#a8dfd0" stroke="#202839" stroke-width="1.5"/>
+<rect x="610" y="162" width="46" height="27" rx="0" fill="#ffc697" stroke="#202839" stroke-width="1.5"/>
+<text x="790" y="184" text-anchor="end" font-size="19" font-family="sans-serif" fill="#202839">1100 units</text>
+<path d="M610 18 V201" stroke="#a83b20" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="420" y="234" text-anchor="middle" font-size="19" font-family="sans-serif" fill="#202839">1,000 frames  ·  teal = images  ·  orange = run records</text>
+</svg>

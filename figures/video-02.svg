@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="260" viewBox="0 0 840 260" role="img">
+<title>A raw RGB picture</title>
+<rect width="840" height="260" rx="12" fill="#fff9ee"/>
+<rect x="40" y="34" width="312" height="175" rx="6" fill="#fdf1d3" stroke="#202839" stroke-width="1.5"/>
+<path d="M52 36 v170" stroke="#495567" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M90 36 v170" stroke="#495567" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M128 36 v170" stroke="#495567" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M166 36 v170" stroke="#495567" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M204 36 v170" stroke="#495567" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M242 36 v170" stroke="#495567" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M280 36 v170" stroke="#495567" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M318 36 v170" stroke="#495567" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M42 44 h308" stroke="#495567" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M42 79 h308" stroke="#495567" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M42 114 h308" stroke="#495567" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M42 149 h308" stroke="#495567" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M42 184 h308" stroke="#495567" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="205" y="79" width="37" height="35" rx="0" fill="#ffc697" stroke="#202839" stroke-width="1.5"/>
+<path d="M242 96 C361 96 361 96 480 96 m-9 -5 l9 5 -9 5" stroke="#202839" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="490" y="55" width="90" height="81" rx="6" fill="#ffb195" stroke="#202839" stroke-width="1.5"/>
+<text x="535" y="104" text-anchor="middle" font-size="26" font-family="sans-serif" fill="#202839">R</text>
+<rect x="587" y="55" width="90" height="81" rx="6" fill="#a8dfb9" stroke="#202839" stroke-width="1.5"/>
+<text x="632" y="104" text-anchor="middle" font-size="26" font-family="sans-serif" fill="#202839">G</text>
+<rect x="684" y="55" width="90" height="81" rx="6" fill="#c0d6fa" stroke="#202839" stroke-width="1.5"/>
+<text x="729" y="104" text-anchor="middle" font-size="26" font-family="sans-serif" fill="#202839">B</text>
+<text x="197" y="239" text-anchor="middle" font-size="22" font-family="sans-serif" fill="#202839">1,920 × 1,080 pixels</text>
+<text x="633" y="176" text-anchor="middle" font-size="22" font-family="sans-serif" fill="#202839">8 bits each</text>
+<text x="633" y="209" text-anchor="middle" font-size="22" font-family="sans-serif" fill="#12675f">3 bytes per pixel</text>
+</svg>

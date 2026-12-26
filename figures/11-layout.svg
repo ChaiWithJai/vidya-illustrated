@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="218" viewBox="0 0 840 218" role="img">
+<title>Bounding boxes</title>
+<rect width="840" height="218" rx="12" fill="#fff9ee"/>
+<rect x="140" y="14" width="190" height="188" rx="6" fill="#fff" stroke="#202839" stroke-width="1.5"/>
+<text x="233" y="50" text-anchor="middle" font-size="20" font-family="sans-serif" fill="#202839">Receipt</text>
+<text x="233" y="100" text-anchor="middle" font-size="19" font-family="sans-serif" fill="#202839">Subtotal 12.00</text>
+<rect x="154" y="132" width="160" height="40" rx="6" fill="#ffc697" stroke="#202839" stroke-width="1.5"/>
+<text x="233" y="159" text-anchor="middle" font-size="19" font-family="sans-serif" fill="#202839">Total 12.00</text>
+<path d="M322 152 C405 152 405 119 488 119 m-9 -5 l9 5 -9 5" stroke="#202839" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="494" y="50" width="130" height="129" rx="6" fill="#fff" stroke="#202839" stroke-width="1.5"/>
+<text x="558" y="80" text-anchor="middle" font-size="14" font-family="sans-serif" fill="#202839">Receipt</text>
+<text x="558" y="110" text-anchor="middle" font-size="14" font-family="sans-serif" fill="#202839">Subtotal 12.00</text>
+<rect x="505" y="132" width="108" height="28" rx="6" fill="#ffc697" stroke="#202839" stroke-width="1.5"/>
+<text x="558" y="152" text-anchor="middle" font-size="14" font-family="sans-serif" fill="#202839">Total 12.00</text>
+</svg>

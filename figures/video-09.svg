@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="260" viewBox="0 0 840 260" role="img">
+<title>Seek to frame eleven</title>
+<rect width="840" height="260" rx="12" fill="#fff9ee"/>
+<rect x="31" y="87" width="260" height="60" rx="0" fill="#a8dfd0" stroke="#202839" stroke-width="1.5"/>
+<text x="161" y="124" text-anchor="middle" font-size="22" font-family="sans-serif" fill="#202839">A × 4</text>
+<text x="31" y="74" text-anchor="middle" font-size="19" font-family="sans-serif" fill="#202839">1</text>
+<rect x="291" y="87" width="195" height="60" rx="0" fill="#ffc697" stroke="#202839" stroke-width="1.5"/>
+<text x="388.5" y="124" text-anchor="middle" font-size="22" font-family="sans-serif" fill="#202839">B × 3</text>
+<text x="291" y="74" text-anchor="middle" font-size="19" font-family="sans-serif" fill="#202839">5</text>
+<rect x="486" y="87" width="130" height="60" rx="0" fill="#d1c5ed" stroke="#202839" stroke-width="1.5"/>
+<text x="551" y="124" text-anchor="middle" font-size="22" font-family="sans-serif" fill="#202839">C × 2</text>
+<text x="486" y="74" text-anchor="middle" font-size="19" font-family="sans-serif" fill="#202839">8</text>
+<rect x="616" y="87" width="195" height="60" rx="0" fill="#a8dfd0" stroke="#202839" stroke-width="1.5"/>
+<text x="713.5" y="124" text-anchor="middle" font-size="22" font-family="sans-serif" fill="#202839">A × 3</text>
+<text x="616" y="74" text-anchor="middle" font-size="19" font-family="sans-serif" fill="#202839">10</text>
+<text x="811" y="74" text-anchor="middle" font-size="19" font-family="sans-serif" fill="#202839">13</text>
+<rect x="681" y="70" width="65" height="94" rx="0" fill="none" stroke="#202839" stroke-width="1.5"/>
+<path d="M713 183 V152 l-5 8 m5 -8 l5 8" stroke="#a83b20" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="420" y="224" text-anchor="middle" font-size="24" font-family="sans-serif" fill="#202839">10 ≤ 11 &lt; 13     →     run 4     →     image A</text>
+</svg>

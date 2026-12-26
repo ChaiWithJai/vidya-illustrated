@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="260" viewBox="0 0 840 260" role="img">
+<title>A gap and an overlap</title>
+<rect width="840" height="260" rx="12" fill="#fff9ee"/>
+<text x="100" y="76" text-anchor="middle" font-size="22" font-family="sans-serif" fill="#202839">Gap</text>
+<rect x="200" y="43" width="180" height="51" rx="0" fill="#a8dfd0" stroke="#202839" stroke-width="1.5"/>
+<rect x="440" y="43" width="300" height="51" rx="0" fill="#ffc697" stroke="#202839" stroke-width="1.5"/>
+<text x="408" y="77" text-anchor="middle" font-size="24" font-family="sans-serif" fill="#a83b20">?</text>
+<text x="100" y="170" text-anchor="middle" font-size="22" font-family="sans-serif" fill="#202839">Overlap</text>
+<rect x="200" y="136" width="240" height="51" rx="0" fill="#a8dfd0" stroke="#202839" stroke-width="1.5"/>
+<rect x="380" y="154" width="360" height="51" rx="0" fill="#ffc697" stroke="#202839" stroke-width="1.5"/>
+<path d="M380 116 v98 M440 116 v98" stroke="#a83b20" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="410" y="244" text-anchor="middle" font-size="20" font-family="sans-serif" fill="#202839">One frame needs exactly one owner.</text>
+</svg>
