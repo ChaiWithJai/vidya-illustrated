@@ -8,7 +8,7 @@ Accounts payable has three messages and enough money to pay the right bills once
 
 Read the inbox in arrival order. The last message came after a network timeout.
 
-![Inbox, Arrival, Invoice, Amount, 1, A • 7, $10, 2, B • 7, $7, 3, A • 7, $10](../figures/07-replay-1.svg)
+![Inbox in order. A7 for $10, B7 for $7, A7 for $10.](../figures/07-replay-1.svg)
 
 Would you release $10, $17 or $27? Give each amount a plausible explanation before choosing.
 
@@ -22,13 +22,13 @@ Each supplier prints its own invoice numbers. Draw a line under the supplier nam
 
 Read the result once per debt.
 
-![Group messages by debt, Key, Arrivals, Owed, A • 7, 1 and 3, $10, B • 7, 2, $7](../figures/07-replay-2.svg)
+![Two deliveries for A7 lead to one $10 bill. B7 contributes $7.](../figures/07-replay-2.svg)
 
 ## Playing the batch again
 
 Imagine a crash after the warehouse writes the result but before the sender gets confirmation. The whole inbox arrives again. How many rows should the payment list contain?
 
-![Replay the same inbox, Run, Messages seen, Debt total, First, 3, $17, Second, 6, $17](../figures/07-replay-3.svg)
+![Replaying maps both debts back to their original keys.](../figures/07-replay-3.svg)
 
 A pipeline is **idempotent** when repeating the same input leaves the intended result unchanged. Rebuilding a list of two debts is one part of the job. Sending money twice from that list would still be a failure. A payment service needs its own record of what it has already sent.
 

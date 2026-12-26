@@ -16,7 +16,7 @@ Both people should find it. The manager wants to know when the shop sold somethi
 
 For this example the shop and warehouse use UTC. Count from 23:59 to midnight, then from midnight to 00:04. You get five minutes even though the date changed.
 
-![Where order 71 belongs, Report, June 30, July 1, Sales, Order 71, —, Arrivals, —, Order 71](../figures/06-time-2.svg)
+![Sale 71 occurred on June 30 and arrived July 1.](../figures/06-time-2.svg)
 
 The sale time is **event time**. The time the warehouse handles the record is **processing time**. Here we use first arrival as the processing milestone. Other systems record several milestones. Write down which one your delay measure uses.
 
@@ -24,7 +24,7 @@ The sale time is **event time**. The time the warehouse handles the record is **
 
 A job that reads only July sales won’t pick up a June sale. Start with arrivals since the last successful load instead. Read their event dates and rebuild the affected sales days from the full source for those days.
 
-![July 1 repair, New arrival, Order 71, 00:04, Event date, June 30, Rebuild June, Next retry, Order 71, Same sale](../figures/06-time-3.svg)
+![The July arrival points back to the June sales book for repair.](../figures/06-time-3.svg)
 
 When you rebuild, write the corrected June total in place of the old one. Adding the entire corrected day to yesterday’s report would count every earlier sale twice.
 

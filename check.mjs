@@ -5,6 +5,10 @@ import assert from 'node:assert/strict'
 
 const read = path => readFileSync(path, 'utf8')
 const expected = JSON.parse(read('expected.json'))
+const trials = JSON.parse(read('picture_tests.json'))
+const reader = read('reader.html')
+assert.equal(trials.length, 18)
+assert(reader.includes('id="practice"'))
 const files = [...read('README.md').matchAll(/^\d+\. \[([^\]]+)\]\((chapters\/.+?)\)$/gm)]
 assert.equal(files.length, 18)
 assert.equal(expected.length, 18)
@@ -13,6 +17,13 @@ for (const [i,[, title, path]] of files.entries()) {
   assert(chapter.includes('# '+(i+1)+'　'+title+'\n'),path)
   assert(read('CONTENTS.md').includes('['+title+']('+path+')'))
   assert(chapter.match(/!\[/g).length >= 3, path)
+  const figures = [...chapter.matchAll(/!\[([^\]]+)\]\(\.\.\/(figures\/[^)]+)\)/g)]
+  const {before, after, question, answer} = trials[i]
+  assert(before >= 1 && before < after && after <= figures.length, path)
+  assert(question && answer && reader.includes(question), path)
+  for (const [,alt,svg] of figures) {
+    assert(alt && reader.includes(Buffer.from(read(svg)).toString('base64')), svg)
+  }
   const db = new DatabaseSync(':memory:')
   const sql = chapter.match(/```sql\n([\s\S]*?)\n```/)[1]
   assert.deepEqual(db.prepare(sql).all().map(Object.values), expected[i], path)

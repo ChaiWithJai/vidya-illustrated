@@ -26,7 +26,7 @@ The reference PDF has 479 embedded image placements across printed pages 1–220
 
 | Chapter | Figures |
 |---|---:|
-| [Fact tables and grain](chapters/01-grain.md) | 3 |
+| [Fact tables and grain](chapters/01-grain.md) | 4 |
 | [Allocating cash to recordings](chapters/02-cash.md) | 3 |
 | [Run-length encoding](chapters/03-video.md) | 15 |
 | [Slowly changing dimensions](chapters/04-history.md) | 3 |

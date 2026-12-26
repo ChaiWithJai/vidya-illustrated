@@ -20,9 +20,9 @@ Three blocks now lie entirely outside the requested day. The warehouse can skip 
 
 ## A block with a hole
 
-A candidate block can still produce no matches. Cover the middle column in the picture. Which of these blocks contains day 2?
+A candidate block can still produce no matches. Hide everything except the two range labels on the left. Which of these blocks contains day 2?
 
-![Two identical range labels, Block, Actual days, Range, A, 1, 2, 4, 1–4, B, 1, 1, 4, 1–4](../figures/10-cost-3.svg)
+![Two blocks share bounds 1–4. Only A holds day 2.](../figures/10-cost-3.svg)
 
 The labels alone can’t tell you. After opening both blocks the row filter rejects every row in B. A report showing zero matching rows can still cost something to run.
 

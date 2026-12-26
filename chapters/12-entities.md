@@ -8,7 +8,7 @@ A purchasing clerk types North Star into the payment system. Two accounts appear
 
 The clerk has two documents. One came through email. The other came through a supplier portal that recorded a verified account ID.
 
-![Incoming documents, Document, Printed name, Verified ID, 1, north star, Missing, 2, North Star, V42](../figures/12-entities-1.svg)
+![Two documents normalize to north star. Only the second has a verified ID.](../figures/12-entities-1.svg)
 
 You can make the two names look identical by converting them to lowercase. Have you learned anything new about where the money should go?
 
@@ -16,11 +16,11 @@ You can make the two names look identical by converting them to lowercase. Have 
 
 A name is useful for finding candidates. It is weak evidence for choosing between them. Preserve the original spelling for the reviewer and use a second field for the lookup.
 
-![Supplier registry, Account, Name, Office, V17, North Star, Portland, V42, North Star, York](../figures/12-entities-2.svg)
+![The name leads to Portland V17 and York V42.](../figures/12-entities-2.svg)
 
 Match each document against both rows. First cross out any mismatched names. You should still have four pairs. Now use a verified ID wherever one exists.
 
-![Candidate accounts, Document, V17, V42, 1, Possible, Possible, 2, Ruled out, Verified](../figures/12-entities-3.svg)
+![Two paths remain for document 1. The verified V42 rules out the path from document 2 to V17.](../figures/12-entities-3.svg)
 
 ## Knowing when to stop
 

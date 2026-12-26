@@ -1,0 +1,128 @@
+[
+  {
+    "before": 1,
+    "after": 3,
+    "question": "The customer buys one more Atlas. The clerk changes the quantity on line 1. How many books and lines now?",
+    "answer": "Four books, two lines. Draw the third Atlas next to the other two. All three still lead back to the same line.",
+    "issue": "The receipt used to repeat titles without drawing copies."
+  },
+  {
+    "before": 2,
+    "after": 3,
+    "question": "The draft lists $64. How many times did each $8 piece leave the bank? Give A three quarters of the deposit. What remains for B?",
+    "answer": "Each piece left the bank once. A gets $24 and B gets $8. In the draft every piece appears twice.",
+    "issue": "The old split never showed how the bank total could double."
+  },
+  {
+    "before": 3,
+    "after": 5,
+    "question": "The playhead goes from frame 9 to 10. Is the next picture new? Is it the start of a new visit?",
+    "answer": "A has appeared before, but C just ended. Frame 10 starts a new visit to A. Compare frame 10 with 9, then with 1.",
+    "issue": "The original sequence works. Test whether the reader separates identity from adjacency."
+  },
+  {
+    "before": 1,
+    "after": 3,
+    "question": "A support ticket arrives at the start of day 8. What plan owns it if a change takes effect immediately?",
+    "answer": "Free owns day 8. The Pro interval ends just as Free begins. A filled endpoint on both would count the same incident twice.",
+    "issue": "The old table gave away the endpoint decision."
+  },
+  {
+    "before": 2,
+    "after": 3,
+    "question": "Add the $6 cake to order 9. Keep both payments. How many times does the export credit the cake? How much does it add?",
+    "answer": "Twice, adding $12. Both P1 and P2 match order 9. Neither tells us which payment bought the cake.",
+    "issue": "The join result was visible without the matching action."
+  },
+  {
+    "before": 1,
+    "after": 2,
+    "question": "The sale report uses the sale time. The arrival report uses the warehouse time. How many records does July 1 gain in each report?",
+    "answer": "Zero sales and one arrival. Move the arrival back across midnight and only the arrival report changes.",
+    "issue": "A date table hid the distinction between the two clocks."
+  },
+  {
+    "before": 1,
+    "after": 3,
+    "question": "Each supplier numbers its own bills. What amount would go unpaid if the clerk paid only the first invoice numbered 7?",
+    "answer": "Supplier B would lose $7. A’s second message repeats the first debt. B’s number belongs to a different sequence.",
+    "issue": "Rows made two suppliers look interchangeable."
+  },
+  {
+    "before": 1,
+    "after": 3,
+    "question": "Wednesday’s trades add $15. Can you publish that change? Can you publish the closing balance without Tuesday’s close?",
+    "answer": "Publish the change. Wait for the balance. An $80 Tuesday close gives $95 while $120 gives $135.",
+    "issue": "A readiness label hid the dependency between days."
+  },
+  {
+    "before": 1,
+    "after": 2,
+    "question": "One customer owns 900 million rows. Would doubling the worker count cut the largest task in half if each customer must stay together?",
+    "answer": "No. One worker still receives at least 900 million rows. The second picture changes the partition rule, allowing three groups.",
+    "issue": "A single total concealed the operation required to reduce the largest task."
+  },
+  {
+    "before": 1,
+    "after": 3,
+    "question": "If all you know is a minimum of 1 and a maximum of 4, can you guarantee that day 2 occurs? Invent a block without it.",
+    "answer": "No. Days 1, 1 and 4 have those bounds. You still need to read the block to reject it.",
+    "issue": "A candidate block looked like a guaranteed hit."
+  },
+  {
+    "before": 2,
+    "after": 3,
+    "question": "The original total occupies (700, 1600) to (900, 1660). If the preview halves the page dimensions, where do its two corners land?",
+    "answer": "The corners land at (350, 800) and (450, 830). Halving only the width would leave the box off the preview.",
+    "issue": "An abstract scale calculation hid the wrong field."
+  },
+  {
+    "before": 1,
+    "after": 3,
+    "question": "The registry lists V17 in Portland and V42 in York. Which candidate can you rule out for document 2? What about document 1?",
+    "answer": "Remove V17 for document 2. Keep both candidates for document 1 until you have independent evidence.",
+    "issue": "The list of candidate counts skipped elimination."
+  },
+  {
+    "before": 1,
+    "after": 2,
+    "question": "Yesterday there were also three FAQs. Does the missing row prove ingestion failed? What count separates a failed load from FAQs with no lesson?",
+    "answer": "Count all FAQ records before filtering by lesson. A failed load has zero. Three unassigned records give three. Both lesson reports have twelve rows.",
+    "issue": "A displayed total erased the competing histories."
+  },
+  {
+    "before": 1,
+    "after": 2,
+    "question": "An alert needs a score of at least 80. Which alert wastes a review? Which real matches never reach the queue?",
+    "answer": "C is the false alarm. E and F are missed. The overlap A, B and D is shared by both fractions.",
+    "issue": "A ratio hid which records entered the denominator."
+  },
+  {
+    "before": 2,
+    "after": 3,
+    "question": "Only tests/inventory.py is authorized. Which path remains after subtracting the approved files from the diff?",
+    "answer": "deploy/config.yml remains. A passing test says nothing about permission to edit it.",
+    "issue": "A verdict gave no opportunity to inspect the offending path."
+  },
+  {
+    "before": 1,
+    "after": 2,
+    "question": "Which milliseconds did the two services both count? What part of the parent request is still unexplained?",
+    "answer": "They overlap from 300 to 600 ms. Neither service accounts for the last 200 ms, from 700 to 900.",
+    "issue": "The combined duration can be mistaken for elapsed time."
+  },
+  {
+    "before": 1,
+    "after": 2,
+    "question": "Revision 42 arrives after the audit. What moves with the new file, and what stays attached to 41?",
+    "answer": "Latest moves to 42. Approval stays with 41. The public pointer stays on 40 until promotion.",
+    "issue": "The audit badge had no physical anchor."
+  },
+  {
+    "before": 2,
+    "after": 3,
+    "question": "Only pairs at least 30 days old enter the report. A dot marks a jump, which counts as a return only on days 1 to 30. Which pairs enter the denominator? Which return counts?",
+    "answer": "A, B and C are old enough. Only A counts as a return. C jumped on day zero and E has an open window.",
+    "issue": "The earlier table separated age from the return event."
+  }
+]

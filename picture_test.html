@@ -1,0 +1,77 @@
+<article id="practice" hidden>
+<small>PICTURE TEST</small>
+<h1 id="prompt"></h1>
+<div id="evidence"></div>
+<p id="ask"></p>
+<form id="guess">
+<label for="answer">What do you predict?</label>
+<textarea id="answer" rows="2" placeholder="Give your answer and point to the clue you used."></textarea>
+<button>Show the next picture</button> <button type="button" id="stuck">I’m stuck</button>
+</form>
+<section id="reveal" hidden>
+<p id="prediction"></p><div id="result"></div><p id="reason"></p>
+<label for="verdict">What helped you get there?</label>
+<select id="verdict"><option value="">Choose one</option><option>The picture was enough</option><option>I needed the explanation</option><option>I could guess from the labels</option><option>I still cannot tell</option></select>
+<label for="comment">Where did you lose the thread?</label>
+<textarea rows="2" id="comment" placeholder="Which mark, word or step would you change?"></textarea>
+<button id="advance">Save and continue</button> <a id="chapter">Read the chapter</a>
+</section>
+<h2>Review your notes</h2>
+<small id="progress"></small>
+<div id="map"></div>
+<p id="storage">Responses stay in this browser. Export them to keep a copy or share them yourself.</p>
+<button id="download">Export responses</button>
+</article>
+<style>
+#practice h1{font-size:1.65em}#practice img{max-width:560px;margin:1em auto}#practice label,#practice button,#practice textarea,#practice select,#storage{font:16px/1.5 system-ui;display:block;margin:10px 0}#practice select,#practice textarea{width:100%;padding:10px;background:white;border:1px solid #687675;border-radius:6px;color:#132e33}#practice button{display:inline-block;margin-right:8px;background:#12564d;color:white;border:0;border-radius:5px;padding:9px 14px;cursor:pointer}#practice #stuck{background:white;color:#12564d;border:1px solid}#practice #map{display:grid;grid-template-columns:repeat(6,1fr);gap:4px;margin-top:14px}#map a{text-align:center;font:16px system-ui;text-decoration:none;padding:9px 1px;border:1px solid #9bb2af;border-radius:5px}#map a[aria-current=true]{border:2px solid #10584f}#map .reviewed{background:#c6e7de}#prediction{border-left:3px solid #ba6523;padding-left:14px;font-style:italic}
+</style>
+<script>
+const trials=TRIALS,el=id=>document.getElementById(id),key='vidya-picture-test-01'
+let responses={},index=0
+function temporary(){el('storage').textContent='Browser storage unavailable. Export before closing this page.'}
+try{responses=JSON.parse(localStorage.getItem(key)||'{}')}catch{temporary()}
+function keep(){
+ try{localStorage.setItem(key,JSON.stringify(responses))}catch{temporary()}
+}
+function showMap(){
+ const count=Object.values(responses).filter(r=>r.verdict).length
+ el('progress').textContent=count+' of 18 reviewed'
+ el('map').replaceChildren()
+ trials.forEach((r,i)=>{let a=document.createElement('a');a.href='#practice-'+(i+1);a.title=r.title;let done=responses[i]?.verdict;a.textContent=(i+1)+(done?' ✓':'');a.className=done?'reviewed':'';a.setAttribute('aria-current',String(i===index));el('map').append(a)})
+}
+function openTrial(id){
+ index=Math.min(17,Math.max(0,Number(id)-1||0))
+ const r=trials[index],saved=responses[index]||{}
+ el('prompt').textContent=(index+1)+' / '+r.title
+ el('evidence').replaceChildren(el('c'+(index+1)).querySelectorAll('img')[r.before-1].cloneNode())
+ el('ask').textContent=r.question
+ el('answer').value=saved.guess||''
+ el('answer').setCustomValidity('')
+ el('comment').value=saved.note||''
+ el('verdict').value=saved.verdict||''
+ el('verdict').setCustomValidity('')
+ el('chapter').href='#c'+(index+1)
+ el('guess').hidden=!!saved.revealed;el('reveal').hidden=!saved.revealed
+ el('advance').textContent=index===17?'Save review':'Save and continue'
+ if(saved.revealed) explain()
+ showMap()
+}
+function explain(){
+ let r=trials[index];el('prediction').textContent='Your prediction — '+responses[index].guess
+ el('result').replaceChildren(el('c'+(index+1)).querySelectorAll('img')[r.after-1].cloneNode())
+ el('reason').textContent=r.answer
+}
+function record(stuck){
+ let guess=el('answer').value.trim()
+ if(!guess&&!stuck){el('answer').setCustomValidity('Enter a prediction or choose I’m stuck.');el('answer').reportValidity();return}
+ responses[index]={chapter:index+1,title:trials[index].title,guess:guess||'Stuck',stuck,revealed:true}
+ keep();openTrial(index+1);el('reveal').scrollIntoView()
+}
+el('answer').oninput=()=>el('answer').setCustomValidity('')
+el('guess').onsubmit=e=>{e.preventDefault();record(false)}
+el('stuck').onclick=()=>record(true)
+function update(){el('verdict').setCustomValidity('');Object.assign(responses[index],{verdict:el('verdict').value,note:el('comment').value});keep();showMap()}
+el('comment').oninput=update;el('verdict').onchange=update
+el('advance').onclick=()=>{if(!el('verdict').value){el('verdict').setCustomValidity('Choose what helped you.');el('verdict').reportValidity();return}update();if(index<17)location.hash='practice-'+(index+2);else el('progress').scrollIntoView()}
+el('download').onclick=()=>{let link=document.createElement('a');link.download='vidya-reading-notes.json';link.href=URL.createObjectURL(new Blob([JSON.stringify(Object.values(responses),null,2)],{type:'application/json'}));link.click();setTimeout(()=>URL.revokeObjectURL(link.href),1000)}
+</script>

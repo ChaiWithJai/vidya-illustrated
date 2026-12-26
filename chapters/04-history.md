@@ -8,7 +8,7 @@ Ada wants credit for an outage on day 8. Support can see that she pays for Pro t
 
 Here are the changes that took effect at the start of each day. Assume each change stays in force until the next one.
 
-![Change log, Day 1, Free, Joined, Day 3, Pro, Upgrade, Day 8, Free, Downgrade, Day 12, Pro, Upgrade](../figures/04-history-1.svg)
+![Four change notices. Free on day 1, Pro on day 3, Free on day 8 and Pro on day 12.](../figures/04-history-1.svg)
 
 If you keep only the newest row, Ada seems to have been on Pro forever. If you keep only the distinct plan names, you lose the fact that she came back. Where have you seen that happen before?
 
@@ -22,9 +22,9 @@ The first Pro period runs through days 3, 4, 5, 6 and 7. That’s five days. Sub
 
 ## Looking up a plan on day 8
 
-If both ends counted, a support ticket opened on day 8 would find two plans. Underline the word “before” in the second test below.
+If both ends counted, a support ticket opened on day 8 would find two plans. Follow the two dots on day 8. The hollow dot means the old plan no longer covers that day.
 
-![Which version owns day 8?, Period, Starts by 8?, 8 before end?, Pro 3–8, Yes, No, Free 8–12, Yes, Yes, Pro 12–…, No, Open](../figures/04-history-3.svg)
+![At day 8, including the end of Pro yields two matches. An open endpoint leaves Free alone.](../figures/04-history-3.svg)
 
 A type 2 slowly changing dimension keeps a row for each version of an entity. An **as-of join** finds the version in effect when an event happened. For this one customer, the event is a single date.
 

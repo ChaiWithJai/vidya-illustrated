@@ -16,7 +16,7 @@ For a fixed 30-day comparison, include a pair once 30 days have elapsed since it
 
 Here is the uncomfortable case. E already returned on day 2. Should we include that success now?
 
-![Return records at the cutoff, Pair, Return day, Age in days, A, 3, 40, B, None, 35, C, 0, 50, D, None yet, 4, E, 2, 5](../figures/18-feedback-2.svg)
+![A jumped on day 3. C jumped on day zero. E jumped on day 2. D and E have incomplete windows.](../figures/18-feedback-2.svg)
 
 ## An early success and an open window
 
@@ -24,7 +24,7 @@ Include E but exclude D and you admit recent visitors only when they help the ra
 
 C jumped on the first day. That is useful activity, but the team asked about coming back on a later day. Only A qualifies among the three mature pairs.
 
-![Same people, different rules, Rule, Returns, Rate, Mature only, 1 of 3, 33%, Also admit E, 2 of 4, 50%, Admit all now, 2 of 5, 40%](../figures/18-feedback-3.svg)
+![The mature set has one success in three. Admitting E alone gives two in four. Adding D gives two in five.](../figures/18-feedback-3.svg)
 
 ## Counting completed windows
 

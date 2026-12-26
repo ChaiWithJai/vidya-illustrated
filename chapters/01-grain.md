@@ -6,27 +6,33 @@
 
 At closing time, Rosa finds three answers to a question she thought was easy. How many sales did the shop make this afternoon?
 
-The bank says one. The clerk says two. The stockroom says three. Only one customer came in. Here’s what she took home.
+Only one customer came in. Here’s what she took home.
 
-![Receipt 17, Line 1 • Atlas, Atlas, Atlas, Line 2 • Maps, Maps, —](../figures/01-grain-1.svg)
+![Receipt 17 lists two Atlases and one Maps. Three physical books sit beside it.](../figures/01-grain-1.svg)
 
-Cover the numbers in the story. Count the books with your finger. Now count how many times the clerk typed a title. Which count would you use to order replacements?
+Count the books with your finger. Now count how many times the clerk typed a title. Which count would you use to order replacements?
 
 ## What one row means
 
-The clerk typed Atlas once and pressed the quantity key. That small shortcut explains the difference between the paper receipt and the stack of books. The first line stands for two physical copies.
+The bank counted one payment, the clerk counted two lines and the stockroom counted three books. The clerk typed Atlas once and pressed the quantity key. That small shortcut explains the difference between the paper receipt and the stack of books. The first line stands for two physical copies.
 
 A table’s **grain** tells you what one row represents. Say the whole sentence aloud. “One row records one title line on one receipt.” The second half matters. Tomorrow’s first customer can also have a line 1.
 
-![Three ways to count receipt 17, Receipt numbers, 17, 1 receipt, Lines on 17, 1 and 2, 2 lines, Copies on 17, 2 + 1, 3 books](../figures/01-grain-2.svg)
+![Both Atlases share the top line. The Maps copy has its own line.](../figures/01-grain-2.svg)
 
 Suppose you find two lines labeled Atlas. Would you merge them? One might be a signed edition at a different price. Keeping the line number lets you defer that decision.
 
+### One more Atlas
+
+The customer changes her mind at the till and takes one more Atlas. The clerk presses the quantity key again. Trace the new book back to the receipt. Does either line number change?
+
+![Three Atlases on line 1 and one Maps on line 2. Four copies in all.](../figures/01-grain-extra.svg)
+
 ## Counting payments
 
-The bank happened to record one payment. Could you prove that from the two receipt lines? Try to invent a way to pay for exactly the same books that would change the bank’s answer.
+Go back to the original three books. The bank recorded one payment. Could you prove that from the two receipt lines? Try to invent a way to pay for exactly the same books that would change the bank’s answer.
 
-![Same bag of books, Monday, Card, 1 payment, Tuesday, Cash + card, 2 payments, Both visits, 2 lines, 3 books](../figures/01-grain-3.svg)
+![The same three books can be paid for by card alone or by card and cash.](../figures/01-grain-3.svg)
 
 A checkout system usually gives payments their own identifiers. A receipt can link the records, but counting receipts only tells you how many receipts you have. The next query deliberately stops there.
 
@@ -43,7 +49,7 @@ Before you hand off the report, replace the heading “sales” with the unit th
 
 ## Exercise
 
-Add one more copy to line two. Which counts change?
+Return to the original three books. Add one more copy to line two. Which counts change?
 
 ---
 

@@ -8,7 +8,7 @@ You ask a coding agent for a regression test. Yesterday a lesson with no FAQ ent
 
 The agent returns a green test run and asks you to merge. The change request authorized exactly one file.
 
-![Change request, Allowed folder, File, Action, tests, inventory.py, Add a test](../figures/15-permissions-1.svg)
+![The approved path leads through tests to inventory.py. deploy/config.yml lies outside it.](../figures/15-permissions-1.svg)
 
 Before you read the agent’s explanation, name two things you would want to know about the patch. Would a passing test answer either one?
 
@@ -24,7 +24,7 @@ One path is familiar. The second changes deployment settings. You don’t need t
 
 Write the changed paths down the left side of a page. Cross out every path the request explicitly allows. Anything still visible needs review.
 
-![Files left after comparison, Changed path, Allowed?, Action, tests/inventory.py, Yes, Inspect test, deploy/config.yml, No, Hold change](../figures/15-permissions-3.svg)
+![Crossing out tests/inventory.py leaves deploy/config.yml.](../figures/15-permissions-3.svg)
 
 The operation is called **set difference**. Order matters. Starting with the approved set would tell you which approved files were untouched. That’s a different question.
 

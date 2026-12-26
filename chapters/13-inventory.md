@@ -8,7 +8,7 @@ Support wants to rebuild the search index before tomorrow’s class. Yesterday t
 
 You have time for one check before the rebuild starts. Would you search for a familiar question, count the lesson again, or open the full inventory?
 
-![The report attached to the ticket, Day 1, Entries, Unit, Lesson text, 8, Chunks, Slides, 4, Pages, Total, 12, Rows](../figures/13-inventory-1.svg)
+![Day 1 shows eight chunks and four slides. There is no FAQ category.](../figures/13-inventory-1.svg)
 
 ## Two explanations for twelve
 
@@ -16,13 +16,13 @@ Maybe three FAQ entries never loaded. Or perhaps all three are in the warehouse 
 
 A search for a familiar question might return one excellent answer. It can’t tell you how many rows were eligible. Even the best match could be a passage from a slide. You need a count by source type for the whole collection.
 
-![What each explanation predicts, If the FAQs…, All FAQ rows, Day 1 FAQs, Never loaded, 0, 0, Lack a lesson, 3, 0](../figures/13-inventory-2.svg)
+![Both cases show the same twelve lesson records. Only one has three more records outside the lesson.](../figures/13-inventory-2.svg)
 
 The warehouse returns eight chunks, four slide pages and three FAQs. The three entries exist. Next, inspect their lesson fields. An entry can have a different lesson, or it can have no lesson at all. Those cases call for different follow-up questions.
 
 ## Following the three entries
 
-![Inspect the lesson field, FAQ ID, Lesson slug, Equals day-1?, F1, NULL, Unknown, F2, NULL, Unknown, F3, NULL, Unknown](../figures/13-inventory-3.svg)
+![All three FAQ records have a NULL lesson. Comparing any to day-1 returns unknown.](../figures/13-inventory-3.svg)
 
 Trace the same IDs through the filter. The records still exist in the full collection.
 
@@ -38,7 +38,7 @@ Run the lesson filter before grouping. Which FAQ records will the grouping step 
 
 Instead, keep every source row and count Day 1 membership in a separate column. F1 contributes one to the inventory and zero to the lesson. Repeat that step for F2 and F3.
 
-![Two ways to display Day 1, Type, Filter first, Count inside, Chunks, 8, 8, Slides, 4, 4, FAQs, No row, 0](../figures/13-inventory-4.svg)
+![A filtered list loses the FAQ row. Conditional counting keeps it with a zero.](../figures/13-inventory-4.svg)
 
 If the FAQs had never loaded, even the second approach would lack a group. Start from a list of expected source types when the report must always include every category.
 

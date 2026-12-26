@@ -8,7 +8,7 @@ An interviewer draws two boxes on a whiteboard. One says May. One says June. A l
 
 Before you draw a table, point to one of the boxes. What would you need to know to defend your choice?
 
-![Two dates for one transaction, May, Playback, Track A, June 4, Deposit 81, $32](../figures/02-cash-1.svg)
+![A plays in May. The bank receives deposit 81 on June 4 for $32.](../figures/02-cash-1.svg)
 
 Ask whether finance wants earnings from plays or cash received. Ask whether a live performance and a studio take count as the same song. In this fictional service, finance wants cash by settlement date and by recording ID. A live take gets its own ID.
 
@@ -16,13 +16,13 @@ Ask whether finance wants earnings from plays or cash received. Ask whether a li
 
 Deposit 81 also covers recording B. The bank statement gives you the total. The contract gives you the split. You join the bank row to both contract rows and send a draft to finance.
 
-![Draft statement, Recording A, Deposit 81, $32, Recording B, Deposit 81, $32, Reported, Two lines, $64](../figures/02-cash-2.svg)
+![Four $8 pieces copied twice create $64.](../figures/02-cash-2.svg)
 
 Finance sends back a single question. “Where did the other $32 come from?”
 
 Both lines point to a real payment. Neither line has a claim on the whole payment. To see the distinction, cut the deposit into four equal pieces. The contract gives A three pieces and B one.
 
-![Deposit 81 split into four equal $8 shares. A has three shares and B has one.](../figures/02-cash-3.svg)
+![The first three $8 pieces go to A, the last goes to B.](../figures/02-cash-3.svg)
 
 ## Reconciling the deposit
 

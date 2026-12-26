@@ -2,9 +2,28 @@
 
 A customer buys $10 of food and earns points for $20. The cashier reaches for the refund button. What would you check first?
 
+![Mina’s receipt and rewards statement for the same order](figures/05-joins-1.svg)
+
+Mina paid $3 with a gift card and $7 by debit. The rewards export looks for every payment with the same order number. Follow the tea.
+
+![The tea finds both payments on order 9](figures/05-joins-2.svg)
+
+How many times will the $6 cake earn points?
+
+<details>
+<summary>Follow the cake through the export</summary>
+
+![Each receipt line meets both payments](figures/05-joins-trace.svg)
+
+The cake earns 12 points. The tea earns 8. The register collected $10. Correct the points before reaching for the refund button.
+
+</details>
+
 **[Investigate the receipt](chapters/05-joins.md)** · [Read from the beginning](chapters/01-grain.md) · [Detailed contents](CONTENTS.md) · [Answers](ANSWERS.md)
 
-Work through 18 illustrated cases. Each includes a small dataset, a SQLite query and a change you can reason through on paper. Open the [offline reader](reader.html) from a downloaded copy for the illustrated edition with answers tucked away.
+**[Download the illustrated reader](https://github.com/ChaiWithJai/vidya-illustrated/raw/refs/heads/main/reader.html)** and open the saved file in a browser. Choose **Picture test** to try the 18 cases before reading the chapters. Record a prediction or choose “I’m stuck” to see the next picture. You can export your notes. The reader sends nothing.
+
+Each case includes a small dataset, a SQLite query and a change you can reason through on paper. [How to review the pictures](VISUAL_REVIEW.md)
 
 ## Contents
 

@@ -8,7 +8,7 @@ The daily report is due in a minute. The audit finishes at 09:58. At 09:59 a sup
 
 The publisher has a button labeled “Publish latest.” What exactly would the button put in front of customers?
 
-![Before the correction, Revision, Contents, State, 40, Yesterday, Public, 41, File A, Passed audit](../figures/17-release-1.svg)
+![Revision 40 is public. Revision 41 passed.](../figures/17-release-1.svg)
 
 ## An approval belongs to a version
 
@@ -16,7 +16,7 @@ Imagine stapling the audit result to the file the auditor actually opened. Now l
 
 The system keeps the old report available while it writes a candidate somewhere readers can’t see. An audit examines that specific candidate. Only a successful promotion moves the public pointer.
 
-![After the correction, Revision, Contents, State, 40, Yesterday, Public, 41, File A, Passed audit, 42, File B, Waiting](../figures/17-release-2.svg)
+![Latest now points to 42. Approval stays on 41.](../figures/17-release-2.svg)
 
 Look at the three pointers separately.
 
@@ -41,7 +41,7 @@ Zero rows match. Keep serving 40 while you check 42. The query answers a questio
 
 Suppose the audit for 42 passes. You check 42, then a new correction creates 43 before you publish. If the second command says “publish latest,” your code has just repeated the original mistake.
 
-![The gap between commands, Step, Candidate, Approved?, Check, 42, Yes, New correction, 43, Pending, Publish latest, 43, No](../figures/17-release-3.svg)
+![After checking 42, revision 43 arrives without approval.](../figures/17-release-3.svg)
 
 Make the storage system check the expected version and move the pointer in one atomic operation. If the expected version changed, leave the pointer alone. In the resulting log, a reviewer should be able to follow a public version back to the exact bytes the auditor saw.
 

@@ -4,17 +4,17 @@
 
 ## Four alerts before lunch
 
-A reviewer can check four suspected document matches before lunch. A detector ranks six candidates. The team chooses a cutoff of 80. Cover the last column and choose the alerts the reviewer will see.
+A reviewer can check four suspected document matches before lunch. A detector ranks six candidates. The team chooses a cutoff of 80. Cover the Verified row and choose the alerts the reviewer will see.
 
-![Ranked matches, ID, Score, Correct match?, A, 95, Yes, B, 93, Yes, C, 88, No, D, 86, Yes, E, 72, Yes, F, 61, Yes](../figures/14-evaluation-1.svg)
+![Scores A to F are 95, 93, 88, 86, 72 and 61. Only C is a false match.](../figures/14-evaluation-1.svg)
 
-Now uncover the last column. A second reviewer checked every candidate, including the two below the cutoff. That extra work lets you answer a question the morning queue alone can’t answer.
+Now uncover the Verified row. A second reviewer checked every candidate, including the two below the cutoff. That extra work lets you answer a question the morning queue alone can’t answer.
 
 ## What did the reviewer receive?
 
 The queue contains A, B, C and D. Three are real matches. One is a false alarm. If you want to know how much of the reviewer’s time went toward real matches, divide three by four. That fraction is **precision**.
 
-![Which IDs count?, Measure, Numerator, Denominator, Precision, A B D, A B C D, Recall, A B D, A B D E F](../figures/14-evaluation-2.svg)
+![A B C D were flagged. A B D E F are valid.](../figures/14-evaluation-2.svg)
 
 ## What did the detector miss?
 
@@ -22,7 +22,7 @@ Start again with all five true matches. The detector found A, B and D. It missed
 
 A manager suggests raising the cutoff to 90 to eliminate false alarms. Follow D as you move the cutoff. Does removing C cost you anything else?
 
-![Move the cutoff, Cutoff, Alerts, Missed, 80, A B C D, E F, 90, A B, D E F](../figures/14-evaluation-3.svg)
+![Raising the cutoff from 80 to 90 removes C and D.](../figures/14-evaluation-3.svg)
 
 The line marks the cutoff. Watch D move out of the queue.
 

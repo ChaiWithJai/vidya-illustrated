@@ -8,7 +8,7 @@ An expense reviewer clicks “Show me the total.” The preview highlights the s
 
 Look at the two receipts. The extractor always takes the first amount that looks like a total.
 
-![Receipts from the same shop, Field, Monday, Tuesday, Subtotal, 12.00, 12.00, Tax, 0.00, 0.96, Total, 12.00, 12.96](../figures/11-layout-1.svg)
+![Subtotal is highlighted twice. It equals Monday’s total but misses Tuesday’s tax.](../figures/11-layout-1.svg)
 
 Monday’s receipt hides the mistake. Tuesday’s costs the employee 96 cents. A test that checks only Monday’s answer rewards the wrong behavior.
 
@@ -26,7 +26,7 @@ The total sits well down the page. A box close to the top is suspect even before
 
 The reviewer’s preview is 500 pixels wide and 1,000 high. Both dimensions halved. If you halve only the width of the box, its starting corner still lands outside the preview.
 
-![Scale every coordinate, Corner, Original, Preview, Upper left, 700, 1600, 350, 800, Lower right, 900, 1660, 450, 830](../figures/11-layout-3.svg)
+![A 200 by 60 pixel crop shrinks to 100 by 30. The two corners halve in both axes.](../figures/11-layout-3.svg)
 
 ## Checking the corners
 

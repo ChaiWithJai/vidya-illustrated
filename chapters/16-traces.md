@@ -26,7 +26,7 @@ There are no child spans here for the time between 700 and 900. It might include
 
 Imagine the answer must wait for both workers. Search gets 100 ms faster. Which worker now finishes last?
 
-![Finish times from request start, Case, Search ends, Lookup ends, Original, 600, 700, Faster search, 500, 700](../figures/16-traces-3.svg)
+![Reducing search by 100 ms does not move the last finish at 700 ms.](../figures/16-traces-3.svg)
 
 The pair still finishes at 700. A faster worker can reduce compute time without getting the answer to the learner any sooner.
 
@@ -41,7 +41,7 @@ The later start and the earlier finish bound the shared interval. If the interva
 
 ## Exercise
 
-The lookup now ends at 500. How much wall time did you save?
+Restore the original search time of 600 ms. Now let the lookup end at 500 ms. How much wall time did you save?
 
 ---
 

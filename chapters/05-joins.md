@@ -8,7 +8,7 @@ Mina slides her receipt across the counter. Then she turns her phone around. Her
 
 The café awards one point for every dollar of food and drink, including purchases paid by gift card. There’s no promotion today. The cashier reaches for the refund button.
 
-![Order 9, L1, Tea, $4, L2, Cake, $6, Phone, Eligible spend, $20](../figures/05-joins-1.svg)
+![Mina holds a $10 café receipt beside a $20 rewards record for the same order.](../figures/05-joins-1.svg)
 
 **Which record would you ask to see before issuing a refund?**
 
@@ -20,7 +20,7 @@ The register shows two settled payments. Mina used the last $3 on her gift card 
 
 Look at the rule that produced the export. “For each item, find every payment with the same order number.” Start with the tea. Which payment has order number 9?
 
-![The tea finds two matches, Item, Payment, Order, L1 • Tea, P1 • Gift $3, 9, L1 • Tea, P2 • Debit $7, 9](../figures/05-joins-2.svg)
+![Tea line L1 matches P1 and P2 because both payments say order 9.](../figures/05-joins-2.svg)
 
 Both do. The join tells us which payments belong to the order. It tells us nothing about how much of the tea Mina paid for with the gift card.
 
@@ -32,9 +32,9 @@ Now let the cake follow the same rule. Predict the number of rows before you rea
 
 Here are the rows as they appear in the export.
 
-![The rewards export, Line, Payment, Points, L1 • Tea, P1, 4, L1 • Tea, P2, 4, L2 • Cake, P1, 6, L2 • Cake, P2, 6](../figures/05-joins-3.svg)
+![The printer repeats each item twice. The running points grow from 4 to 8 to 14 to 20.](../figures/05-joins-3.svg)
 
-Run your finger down the last column. Four, eight, fourteen, twenty. You’ve reproduced the phone’s total without charging Mina another cent.
+Follow the ends of the bars on the right. Four, eight, fourteen, twenty. You’ve reproduced the phone’s total without charging Mina another cent.
 
 For one order, each of two lines met each of two payments. That makes 2 × 2 rows. A customer who pays with a single card generates 2 × 1 rows. That’s why a test with one payment would pass.
 
@@ -44,7 +44,7 @@ An engineer suggests adding each distinct price once. Try it on the tea and cake
 
 The next customer buys two different sandwiches for $5 each. How many different prices can you find?
 
-![Order 10, L1 • Egg, $5, First line, L2 • Cheese, $5, Second line, Distinct prices, $5, One price](../figures/05-joins-4.svg)
+![Two different sandwiches each have a $5 price. A list of unique prices retains just one $5.](../figures/05-joins-4.svg)
 
 The shortcut takes five points away from this customer. A price can repeat for a perfectly good reason. To count each line once, keep its identity until you’ve finished adding the lines.
 
