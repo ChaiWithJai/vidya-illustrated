@@ -2,17 +2,37 @@
 
 # 8　Backfills and dependencies
 
-## Partition readiness
+## Can Wednesday close?
 
-Wednesday finished loading before Tuesday. The team wants to publish every daily report through Wednesday.
+The trading desk needs a statement through Wednesday. The scheduler says Wednesday succeeded. Tuesday’s price file has been delayed. The desk asks whether it can at least publish Wednesday’s numbers.
 
-**What does a green Wednesday tell you about Tuesday?**
+Before you look at the scheduler again, ask what the statement contains. Is it the value of Wednesday’s trades or the balance at the end of Wednesday?
 
-![Monday and Wednesday have complete inputs. Tuesday is missing a price partition.](../images/airflow.svg)
+![Inputs that passed validation, Date, Orders, Prices, Mon, Present, Present, Tue, Present, Missing, Wed, Present, Present](../figures/08-backfills-1.svg)
 
-A partition is a slice of a table, here one day. Each daily report needs orders and prices for its own date. Start from the calendar of expected days. Starting from successful loads alone could hide a missing day.
+## An independent daily report
 
-## Checking upstream completeness
+For a daily report each row needs two inputs from its own day. Cover the Tuesday row with your hand. Can you still compute Wednesday’s value? Yes. Both files are present.
+
+Suppose Tuesday’s orders disappear too. A list made from successful loads might now show only Monday and Wednesday. Nothing in that list tells you Tuesday was expected. Start with a calendar and look for the inputs each day requires.
+
+![Daily values, Mon, Both inputs, Publish, Tue, No prices, Wait, Wed, Both inputs, Publish](../figures/08-backfills-2.svg)
+
+Now compare the two reporting rules.
+
+![Daily totals stand alone. For a running balance the missing Tuesday close blocks Wednesday as well.](../figures/08-backfills-trace.svg)
+
+## A balance carried forward
+
+Monday closes at $100. Wednesday adds $15. What should the desk print as Wednesday’s closing balance?
+
+Try two possible values for Tuesday. Neither changes Wednesday’s files.
+
+![Two possible balances, Tuesday, Wed change, Wed close, Close $80, +$15, $95, Close $120, +$15, $135](../figures/08-backfills-3.svg)
+
+The daily job can be green in both worlds. The running balance depends on Tuesday. When the missing prices arrive, rebuild Tuesday and every later balance that used its close. That historical repair is a **backfill**.
+
+## Checking the calendar
 
 ```sql
 WITH days(day, seq) AS (
@@ -29,9 +49,7 @@ FROM days d LEFT JOIN loaded l ON d.day = l.day
 GROUP BY d.day, d.seq ORDER BY d.seq;
 ```
 
-## Recap
-
-Monday and Wednesday can each publish an independent daily result. Tuesday waits. If Wednesday contains a running balance, the answer changes. It depends on Tuesday’s closing balance as well.
+The query marks Monday and Wednesday ready for independent daily values. Tuesday waits. The source filter belongs in the join so that even a day with no qualifying files stays on the calendar. Here “loaded” means the file passed validation.
 
 ## Exercise
 

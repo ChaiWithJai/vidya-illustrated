@@ -10,7 +10,7 @@ Only quantity changes, from three to four. A separate new line would also change
 
 <a id="answer-2"></a>
 
-## 2　Many-to-many relationships
+## 2　Allocating cash to recordings
 
 SQLite truncates these integer divisions. The sum falls short by one cent. Under a largest-remainder rule, A has the larger fractional share, so A receives 2,401 and B receives 800. Agree on a tie rule too. This is an interview exercise, not a claim about Spotify’s accounts.
 
@@ -37,9 +37,9 @@ The first Pro interval ends at six. Insert Enterprise for [6,8). The change on d
 
 <a id="answer-5"></a>
 
-## 5　Join cardinality
+## 5　Joining orders and payments
 
-$5. Distinct prices are different from distinct items.
+The soup meets all three payments. The old export credits $30. The register collected $10. Grant ten points. The payment records show no excess to refund.
 
 [Return to chapter 5](chapters/05-joins.md)
 
@@ -93,7 +93,7 @@ The x coordinates become 370 and 470. The y coordinates stay fixed.
 
 <a id="answer-12"></a>
 
-## 12　Entity resolution
+## 12　Matching supplier records
 
 Use a left join from documents and COUNT(r.id). COUNT(*) includes the unmatched left row.
 
@@ -101,9 +101,9 @@ Use a left join from documents and COUNT(r.id). COUNT(*) includes the unmatched 
 
 <a id="answer-13"></a>
 
-## 13　Retrieval and aggregation
+## 13　Search results and inventory counts
 
-Split the FAQ stack into two rows, one stamped and two unstamped. Inventory stays 15. The lesson grows to 13. In the lab, reconcile the semantic view with a direct grouped query at the same scope.
+F2 still exists in the global count of 15. The lesson rises to 13, including one FAQ. Replacing F3 with another F1 preserves both counts. Compare the IDs against the expected set and check uniqueness. The missing F3 and the repeated F1 reveal different parts of the error.
 
 [Return to chapter 13](chapters/13-inventory.md)
 
@@ -111,13 +111,13 @@ Split the FAQ stack into two rows, one stamped and two unstamped. Inventory stay
 
 ## 14　Precision and recall
 
-Four correct among five predictions. Precision and recall are both 80%. Select a threshold on validation data and reserve separate examples for reporting.
+E joins the queue. Four of the five alerts are correct, and the detector found four of the five real matches. Precision and recall are both 80%. Five alerts exceed the morning budget by one. Decide who handles the fifth before changing the cutoff.
 
 [Return to chapter 14](chapters/14-evaluation.md)
 
 <a id="answer-15"></a>
 
-## 15　Agent permissions
+## 15　Reviewing a coding agent’s changes
 
 Run the new test against a known broken fixture. It must fail there and pass after the fix. Scope and behavior require separate checks.
 
@@ -125,7 +125,7 @@ Run the new test against a known broken fixture. It must fail there and pass aft
 
 <a id="answer-16"></a>
 
-## 16　Distributed tracing
+## 16　Reading a distributed trace
 
 The two spans now cover 600 ms instead of 700. End-to-end savings depend on what the parent waited for.
 
@@ -133,7 +133,7 @@ The two spans now cover 600 ms instead of 700. End-to-end savings depend on what
 
 <a id="answer-17"></a>
 
-## 17　Write-audit-publish
+## 17　Write, audit, publish
 
 The fingerprint differs. Reject the promotion, create an immutable revision and rerun checks against that revision.
 
@@ -141,7 +141,7 @@ The fingerprint differs. Reject the promotion, create an immutable revision and 
 
 <a id="answer-18"></a>
 
-## 18　Feedback and evaluation bias
+## 18　Measuring return visits
 
 The pending count rises by 100. The mature rate remains one third. Compare cohorts with the same observation window.
 

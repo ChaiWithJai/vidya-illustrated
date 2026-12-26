@@ -1,26 +1,22 @@
 # The Illustrated Analytics Engineer
 
-*How data becomes information, how information gets lost, and how to build systems you can check.*
+A customer buys $10 of food and earns points for $20. The cashier reaches for the refund button. What would you check first?
 
-Two recordings can show the same three pictures in different orders. If all you saved was a list of pictures, could you tell which recording a student watched?
+**[Investigate the receipt](chapters/05-joins.md)** · [Read from the beginning](chapters/01-grain.md) · [Detailed contents](CONTENTS.md) · [Answers](ANSWERS.md)
 
-**[Start with run-length encoding](chapters/03-video.md)** · [Detailed contents](CONTENTS.md) · [Answers to exercises](ANSWERS.md)
+Work through 18 illustrated cases. Each includes a small dataset, a SQLite query and a change you can reason through on paper. Open the [offline reader](reader.html) from a downloaded copy for the illustrated edition with answers tucked away.
 
-![The same three images can describe two different histories.](figures/video-04.svg)
+## Contents
 
-This working edition contains one full chapter and seventeen short worked lessons. Each includes a runnable SQL example. The cases use small synthetic datasets so you can trace the result on paper.
-
-# Contents
-
-## I　Representing the world
+### I　Representing the world
 
 1. [Fact tables and grain](chapters/01-grain.md)
-2. [Many-to-many relationships](chapters/02-cash.md)
+2. [Allocating cash to recordings](chapters/02-cash.md)
 3. [Run-length encoding](chapters/03-video.md)
 4. [Slowly changing dimensions](chapters/04-history.md)
-5. [Join cardinality](chapters/05-joins.md)
+5. [Joining orders and payments](chapters/05-joins.md)
 
-## II　Moving information
+### II　Moving information
 
 6. [Event time and processing time](chapters/06-time.md)
 7. [Idempotent pipelines](chapters/07-replay.md)
@@ -28,19 +24,19 @@ This working edition contains one full chapter and seventeen short worked lesson
 9. [Partitioning and data skew](chapters/09-partitions.md)
 10. [Query cost and pruning](chapters/10-cost.md)
 
-## III　Document processing and evaluation
+### III　Document processing and evaluation
 
 11. [Document layout and OCR](chapters/11-layout.md)
-12. [Entity resolution](chapters/12-entities.md)
-13. [Retrieval and aggregation](chapters/13-inventory.md)
+12. [Matching supplier records](chapters/12-entities.md)
+13. [Search results and inventory counts](chapters/13-inventory.md)
 14. [Precision and recall](chapters/14-evaluation.md)
 
-## IV　Agent orchestration and verification
+### IV　Agent orchestration and verification
 
-15. [Agent permissions](chapters/15-permissions.md)
-16. [Distributed tracing](chapters/16-traces.md)
-17. [Write-audit-publish](chapters/17-release.md)
-18. [Feedback and evaluation bias](chapters/18-feedback.md)
+15. [Reviewing a coding agent’s changes](chapters/15-permissions.md)
+16. [Reading a distributed trace](chapters/16-traces.md)
+17. [Write, audit, publish](chapters/17-release.md)
+18. [Measuring return visits](chapters/18-feedback.md)
 
 ## Running the experiments
 
@@ -49,3 +45,7 @@ Download or clone this repository. Open [experiment.html](experiment.html) local
 Run `node check.mjs` with Node.js 24 to execute the SQL printed in the book against in-memory SQLite databases and check the local links. No credentials or package installation required.
 
 [Course references](SOURCES.md) · [Illustration notes](ILLUSTRATING.md) · [Editorial benchmark](BENCHMARK.md)
+
+## Rebuilding the reader
+
+After editing a chapter, run `python3 build_reader.py` from the book directory with `markdown-it-py` installed. It embeds the illustrations, exercises and answers in `reader.html`. The course references still require a connection. You can also open [the receipt exercise](receipt.html) on its own.

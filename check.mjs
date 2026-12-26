@@ -12,6 +12,7 @@ for (const [i,[, title, path]] of files.entries()) {
   const chapter = read(path)
   assert(chapter.includes('# '+(i+1)+'　'+title+'\n'),path)
   assert(read('CONTENTS.md').includes('['+title+']('+path+')'))
+  assert(chapter.match(/!\[/g).length >= 3, path)
   const db = new DatabaseSync(':memory:')
   const sql = chapter.match(/```sql\n([\s\S]*?)\n```/)[1]
   assert.deepEqual(db.prepare(sql).all().map(Object.values), expected[i], path)
@@ -27,7 +28,7 @@ for (const folder of ['.', 'chapters']) {
       const dest=resolve(dirname(f),path)
       assert(existsSync(dest),target)
       if (fragment) {
-        const anchors=[...read(dest).matchAll(/^#+ (.*)$/gm)].map(m=>m[1].toLowerCase().replaceAll(' ','-'))
+        const anchors=[...read(dest).matchAll(/^#+ (.*)$/gm)].map(m=>m[1].toLowerCase().replace(/[^a-z0-9 ]/g,'').replaceAll(' ','-'))
         assert(anchors.includes(fragment)||read(dest).includes('id="'+fragment+'"'),target)
       }
     }

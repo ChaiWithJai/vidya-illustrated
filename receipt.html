@@ -1,0 +1,44 @@
+Warning: truncated output (original token count: 47691)
+Total output lines: 51
+
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>The $20 receipt · Vidya</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f8f6ef;color:#1e302e;font:18px/1.55 Georgia,serif}main{max-width:860px;margin:auto;padding:32px 5% 80px}nav,button,input,select,small,summary,th,label,textarea{font:600 14px/1.45 system-ui}nav{display:flex;gap:8px;flex-wrap:wrap;border-bottom:1px solid #ccc;padding-bottom:18px}nav strong{margin:auto auto auto 0;letter-spacing:2px}button,select,input,textarea{border:1px solid #aab5ac;background:white;color:inherit;border-radius:7px;padding:10px;max-width:100%}button,summary,select{cursor:pointer}button:hover,button[aria-pressed=true]{background:#154e47;color:white}small,summary{color:#176658}h1{font-size:clamp(34px,6vw,54px);letter-spacing:-.045em;line-height:1.05;margin:20px 0}h2{line-height:1.2}article{margin-top:32px}section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(235px,100%),1fr));gap:16px;margin:20px 0}aside,details{background:white;padding:18px;border:1px solid #ddd9cd;border-radius:6px}aside{border-top:4px solid #23685f;font:15px/1.8 monospace}summary{font-size:16px}details{margin:12px 0}details[open] summary{margin-bottom:16px}b{color:#974019}table{width:100%;text-align:left;border-collapse:collapse;font:15px/1.5 monospace}td,th{padding:8px 4px;border-bottom:1px solid #deded3}tr.hot{background:#ffebc3}pre{padding:16px;background:#143934;color:#f9fbf5;overflow:auto;font-size:14px}textarea,select{width:100%}img{width:100%}blockquote{margin:18px 0;padding-left:18px;border-left:3px solid #df8a55}a{color:#136455}#list{max-height:65vh;overflow:auto}#list p{margin:0;padding:12px;border-bottom:1px solid #ccc}p{max-width:65ch}button:focus-visible,summary:focus-visible{outline:3px solid #d67641}
+</style><main><nav><strong>VIDYA</strong><a href="reader.html#c5">Return to chapter 5</a></nav>
+<article><small>05 &nbsp; / &nbsp; Joining orders and payments</small>
+<h1>Did you charge me twice?</h1>
+<p>Mina slides her receipt across the counter. Then she turns her phone around.</p>
+<section><aside>COUNTER &nbsp; / &nbsp; ORDER 9<hr>L1　Tea　　　 $4<br>L2　Cake　　　$6<hr>Total　　　 <strong>$10</strong></aside><aside>REWARDS &nbsp; / &nbsp; ORDER 9<hr>Today’s eligible spend<br><b style="font:36px Georgia">$20</b><br>1 point per dollar</aside></section>
+<p>The café gives a point for every dollar of food and drink, even when you use a gift card. There’s no promotion today. The cashier reaches for the refund button.</p>
+<strong>What would you check first?</strong><p id=choices><button>Payment records</button> <button>Rewards export</button> <button>Issue a refund</button></p><p role=status id=reply></p>
+<details id=ledger><summary>Open the payment records</summary>
+<table><tr><th>Receipt</th><th>Payment</th><th>Settled</th></tr><tr><td>9</td><td>P1 · Gift card</td><td>$3</td></tr><tr><td>9</td><td>P2 · Debit</td><td>$7</td></tr></table>
+<p>The complete register shows $10 collected. A second $10 charge would need evidence of another payment. The rewards screen alone can’t establish one.</p>
+<p>Mina remembers using the last three dollars on her gift card. The barista says customers who pay with just one card have never mentioned this.</p>
+<strong>How many rows would you get if you paired each receipt line with every payment on order 9?</strong></details>
+<details id=exportView><summary>Unfold the rewards export</summary>
+<p>The export matches rows by order number. Follow L1. Its first match is P1. Does the second payment also carry order number 9?</p>
+<button id=trace>Follow the tea</button> <button id=single>Try one $10 payment</button>
+<div id=matches></div>
+<p id=explain></p>
+<p>A match means the payment belongs to this <em>order</em>. We have no record of how much of the gift card went toward the tea. For rewards we only need each receipt line once.</p>
+</details>
+<details><summary>Try a repair on a second receipt</summary><p>The engineer proposes counting each distinct price once. That gives $4 + $6 on order 9. Now the next customer buys two different $5 sandwiches and uses two cards.</p>
+<section><aside>ORDER 10<hr>L1　Egg　　　 $5<br>L2　Cheese　　$5</aside><aside>PAYMENTS<hr>P3　Gift　　　$2<br>P4　Debit　　 $8</aside></section>
+<p>How much eligible spend does the distinct-price rule give this customer?</p>
+<div id=test><button>$5</button> <button>$10</button> <button>$20</button></div><p role=status id=answer></p></details>
+<details><summary>Check both receipts in SQL</summary>
+<p>Give each side one row per order before joining. This example assumes unique receipt lines and settled payment records, with no tax, tips or refunds. The left join keeps an unpaid receipt visible.</p>
+<pre id=sql></pre><table><tr><th>Order</th><th>Eligible</th><th>Paid</th></tr><tr><td>9</td><td>$10</td><td>$10</td></tr><tr><td>10</td><td>$10</td><td>$10</td></tr></table>
+<p>For Mina, leave the payment alone. Correct the rewards record from 20 points to 10 and check other split payments before rerunning the export.</p></details>
+<h2>One more customer</h2><p>Order 11 has one $10 soup and three payments of $2, $3 and $5. Predict the old export’s eligible spend, the amount collected and the corrected reward. Would you refund anything?</p>
+<details><summary>Check your reasoning</summary>One line matches three payments. The old export credits $30. The register collected $10. Grant 10 points. No refund is due. If the register showed two separate $10 settlements instead, investigate those payments before deciding.</details>
+<small>Original fictional variation on Vidya chapter 5. All amounts in dollars.</small></article>
+<script>const $=s=>document.getElementById(s);
+$('sql').textContent="WITH items(ord, line, price) AS (\n  VALUES (9,1,4),(9,2,6),(10,1,5),(10,2,5)\n), payments(ord, payment, paid) AS (\n  VALUES (9,1,3),(9,2,7),(10,3,2),(10,4,8)\n), food AS (\n  SELECT ord, SUM(price) AS eligible\n  FROM items GROUP BY ord\n), settled AS (\n  SELECT ord, SUM(paid) AS collected\n  FROM payments GROUP BY ord\n)\nSELECT ord, eligible, collected\nFROM food LEFT JOIN settled USING (ord)\nORDER BY ord;"
+$('choices').onclick=e=>{let i=[...$('choices').children].indexOf(e.target);if(i<0)return;$('reply').textContent=['Look for actual payments before authorizing a refund.','That explains the points. You still need the payment ledger to answer Mina.','A refund moves money. First establish how much actually settled.'][i];$(i===1?'exportView':'ledger').open=true}
+let tea=false,one=false
+function show(){let t='<table><tr><th>Line</th><th>Payment</th><th>Credited</th></tr>';for(let l of [1,2])for(let p of one?['P3']:['P1','P2'])t+='<tr class="'+(tea&&l===1?'hot':'')+'"><td>L'+l+(l===1?' Tea':' Cake')+'</td><td>'+p+'</td><td>$'+(l===1?4:6)+'</td></tr>';$('matches').innerHTML=t+'</table>';$('explain').textContent=one?'Two lines × one payment. $4 + $6 = $10. The mistake stays hidden.':'Two lines × two payments. $4 + $4 + $6 + $6 = $20. Each line earns points twice.';$('single').textContent=one?'Restore split payment':'Try one $10 payment';$('trace').setAttribute('aria-pressed',tea)}
+$('trace').onclick=()=>{tea=!tea;show()};$('single').onclick=()=>{one=!one;show()};show()
+$('test').onclick=e=>{if(e.target.tagName==='BUTTON')$('answer').textContent=({'$5':'Exactly. One price survives, so the customer loses five points.','$10':'That is the correct spend. How many different prices were on the receipt?','$20':'That is the original export. Cross out every repeated price and count again.'})[e.target.textContent]}
+</script></main></html>

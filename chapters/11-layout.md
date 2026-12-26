@@ -2,26 +2,42 @@
 
 # 11　Document layout and OCR
 
-## Bounding boxes
+## The right number in the wrong place
 
-A receipt contains a subtotal and a total, both reading 12.00. One includes tax of zero. To audit an extraction you need to find the correct occurrence even when the strings are identical.
+An expense reviewer clicks “Show me the total.” The preview highlights the subtotal. The product team points out that the extracted amount is correct. Would you let the next hundred receipts through?
 
-![Page 2 → Subtotal 12, Total 12 → Which box?](../figures/11-layout.svg)
+Look at the two receipts. The extractor always takes the first amount that looks like a total.
 
-Keep a page identifier and a coordinate convention. Here the origin is the top left of a 1,000 by 2,000 pixel page. The total begins at (700,1600). A preview renders at half size.
+![Receipts from the same shop, Field, Monday, Tuesday, Subtotal, 12.00, 12.00, Tax, 0.00, 0.96, Total, 12.00, 12.96](../figures/11-layout-1.svg)
 
-## Transforming coordinates
+Monday’s receipt hides the mistake. Tuesday’s costs the employee 96 cents. A test that checks only Monday’s answer rewards the wrong behavior.
+
+## Finding the second occurrence
+
+Optical character recognition, or OCR, can give you text and a rectangle around each occurrence. Keep the page number with the rectangle. The same coordinates can appear on every page.
+
+Start at the top left of page 2. Move right to increase x and down to increase y. The page measures 1,000 by 2,000 pixels. The two corners of the total are (700, 1600) and (900, 1660).
+
+![A receipt page and a half-size copy with the same total field marked at 70% across and 80% down.](../figures/11-layout-2.svg)
+
+The total sits well down the page. A box close to the top is suspect even before you read the number. Store the original page dimensions too. Without them, you can’t tell how far down 1,600 pixels should be.
+
+## Shrinking the preview
+
+The reviewer’s preview is 500 pixels wide and 1,000 high. Both dimensions halved. If you halve only the width of the box, its starting corner still lands outside the preview.
+
+![Scale every coordinate, Corner, Original, Preview, Upper left, 700, 1600, 350, 800, Lower right, 900, 1660, 450, 830](../figures/11-layout-3.svg)
+
+## Checking the corners
 
 ```sql
 WITH box(x1,y1,x2,y2) AS (VALUES (700,1600,900,1660))
 SELECT x1/2, y1/2, x2/2, y2/2 FROM box;
 ```
 
-**Result**　(350,800) to (450,830)
+The resulting box is 100 pixels wide and 30 high. In this example every coordinate divides evenly. For fractional results, keep the precision until you draw the box.
 
-## Recap
-
-A highlight copied in raw pixels will miss. Scale both corners. If the preview crops or rotates the image, apply that transform as well. A correctly placed highlight establishes provenance, while the amount still needs independent verification.
+Verify that the highlighted amount belongs to the Total label. Then try Tuesday’s receipt. An amount check and a location check catch different errors.
 
 ## Exercise
 
@@ -29,4 +45,4 @@ The preview adds a margin of 20 pixels on the left. Which coordinates change?
 
 ---
 
-[Check your answer](../ANSWERS.md#answer-11)　 ·　 [Next → Entity resolution](12-entities.md)
+[Check your answer](../ANSWERS.md#answer-11)　 ·　 [Next → Matching supplier records](12-entities.md)

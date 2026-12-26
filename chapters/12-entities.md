@@ -1,16 +1,34 @@
 [Contents](../README.md)　 /　 [Detailed contents](../CONTENTS.md)
 
-# 12　Entity resolution
+# 12　Matching supplier records
 
-## Candidate matching
+## Which North Star sent the bill?
 
-Two invoices say “North Star”. One is from Portland and one from York. A name match now sends a payment to the wrong account. What would convince you that two mentions are the same supplier?
+A purchasing clerk types North Star into the payment system. Two accounts appear. The Portland supplier sells fixtures. The York supplier installs them. Both worked on the same store.
 
-![North Star → Portland, York → V17, V42](../figures/12-entities.svg)
+The clerk has two documents. One came through email. The other came through a supplier portal that recorded a verified account ID.
 
-Normalize names to generate candidates. Resolve candidates with a stable identifier from an independent registry. Preserve the original text. A missing ID leaves a genuine decision for a reviewer.
+![Incoming documents, Document, Printed name, Verified ID, 1, north star, Missing, 2, North Star, V42](../figures/12-entities-1.svg)
 
-## Ambiguous candidates
+You can make the two names look identical by converting them to lowercase. Have you learned anything new about where the money should go?
+
+## Making a shortlist
+
+A name is useful for finding candidates. It is weak evidence for choosing between them. Preserve the original spelling for the reviewer and use a second field for the lookup.
+
+![Supplier registry, Account, Name, Office, V17, North Star, Portland, V42, North Star, York](../figures/12-entities-2.svg)
+
+Match each document against both rows. First cross out any mismatched names. You should still have four pairs. Now use a verified ID wherever one exists.
+
+![Candidate accounts, Document, V17, V42, 1, Possible, Possible, 2, Ruled out, Verified](../figures/12-entities-3.svg)
+
+## Knowing when to stop
+
+Document 1 has two candidates. Hold it for confirmation through an established supplier channel. Document 2 has one account supported by the portal. Matching a supplier still leaves ordinary payment approvals in place.
+
+A single name match can also be misleading. A new supplier may be missing from the registry. The number of candidates tells you how crowded the shortlist is. It cannot certify that the right account is on it.
+
+## Counting candidates
 
 ```sql
 WITH registry(id, name) AS (VALUES ('V17','North Star'),('V42','North Star')),
@@ -19,11 +37,7 @@ SELECT doc, COUNT(*) FROM docs d JOIN registry r ON lower(d.name)=lower(r.name)
  AND (d.vendor IS NULL OR d.vendor=r.id) GROUP BY doc ORDER BY doc;
 ```
 
-**Result**　Document 1 has two candidates. Document 2 has one.
-
-## Recap
-
-An inner join silently loses unmatched documents. A production review queue must include zero matches as well as ambiguous matches. A single name match still needs validation if names can collide.
+The result gives two candidates for document 1 and one for document 2. The condition allows either candidate when the ID is missing. A supplied but unknown ID behaves differently. Follow that document through the inner join in the exercise.
 
 ## Exercise
 
@@ -31,4 +45,4 @@ Add a document with a nonexistent vendor ID. How can you see zero?
 
 ---
 
-[Check your answer](../ANSWERS.md#answer-12)　 ·　 [Next → Retrieval and aggregation](13-inventory.md)
+[Check your answer](../ANSWERS.md#answer-12)　 ·　 [Next → Search results and inventory counts](13-inventory.md)

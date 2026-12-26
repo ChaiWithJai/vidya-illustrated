@@ -1,16 +1,32 @@
 [Contents](../README.md)　 /　 [Detailed contents](../CONTENTS.md)
 
-# 18　Feedback and evaluation bias
+# 18　Measuring return visits
 
-## Observation windows
+## The week the course grew
 
-Ten people joined yesterday. None returned within 30 days yet. Counting them all as failures makes a growing product look worse every week.
+Ten new people join the course on Thursday. On Friday the team’s 30-day return rate falls. Nobody from the earlier group has changed their behavior. How could yesterday’s signups make an older lesson look worse?
 
-![New viewers → Window open, Window closed → Pending, Scorable](../figures/18-feedback.svg)
+The course counts a return when a viewer comes back to the same lesson on a later day and jumps to an annotated moment within 30 days. One viewer watching two lessons creates two viewer–lesson pairs.
 
-Define a return as later-day playback with an annotated jump within 30 days. Use a measured viewer and lesson pair as the unit. For a fixed-window comparison, wait until each pair has had the entire opportunity.
+![A, B and C have 40, 35 and 50 days of history. D and E have 4 and 5 days.](../figures/18-feedback-1.svg)
 
-## Mature cohorts
+## Who has had thirty days?
+
+For a fixed 30-day comparison, include a pair once 30 days have elapsed since its first visit. A through C qualify. D has had four days. E has had five.
+
+Here is the uncomfortable case. E already returned on day 2. Should we include that success now?
+
+![Return records at the cutoff, Pair, Return day, Age in days, A, 3, 40, B, None, 35, C, 0, 50, D, None yet, 4, E, 2, 5](../figures/18-feedback-2.svg)
+
+## An early success and an open window
+
+Include E but exclude D and you admit recent visitors only when they help the rate. Count D as a failure and you decide the outcome before the visitor has had a chance to finish. Wait for both windows to close when comparing complete cohorts.
+
+C jumped on the first day. That is useful activity, but the team asked about coming back on a later day. Only A qualifies among the three mature pairs.
+
+![Same people, different rules, Rule, Returns, Rate, Mature only, 1 of 3, 33%, Also admit E, 2 of 4, 50%, Admit all now, 2 of 5, 40%](../figures/18-feedback-3.svg)
+
+## Counting completed windows
 
 ```sql
 WITH pairs(age_days, return_day) AS (
@@ -20,11 +36,9 @@ SELECT COUNT(*), SUM(CASE WHEN return_day BETWEEN 1 AND 30 THEN 1 ELSE 0 END)
 FROM pairs WHERE age_days>=30;
 ```
 
-**Result**　3 mature pairs and 1 qualifying return
+The query returns three mature pairs and one return. It assumes the input preserves a qualifying later return if one occurred. If the source stores only the first jump, a day-zero jump could hide a later visit. Check the event history before using that shortcut.
 
-## Recap
-
-The same-day jump is excluded. Two pairs are still pending under this reporting rule, including an early success. Counting only early successes while ignoring early failures would inflate the result. A return can reflect usefulness or confusion. Ask what the viewer needed.
+A learner might return because a demonstration was valuable or because the explanation was confusing. A return rate can show you where to ask a question. Ask a returning learner which moment they needed and what they did next.
 
 ## Exercise
 

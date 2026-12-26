@@ -20,31 +20,29 @@ Printed page 1 corresponds to PDF page 20. Counts use pdftotext layout output, s
 
 The first Vidya edition had five files totaling 1,280 whitespace-separated words including Markdown. Chapter 3 was 232. The expanded chapter uses fifteen figures and covers the same sequence from three different grains. Run the checks for current chapter lengths.
 
-For a chapter to count as developed, give the reader an input they can trace, a tempting mistake they can disprove, a worked implementation, a cost or correctness boundary, and a different problem for independent practice. The short lessons still need expansion. [Contents](CONTENTS.md)
+## Current edition
 
-## Measuring this edition
+The reference PDF has 479 embedded image placements across printed pages 1–220, including recurring chapter portraits. The numbers below count illustrations used in each chapter. A figure can contain several panels. Neither count measures comprehension.
 
-The same word-token rule applied to the raw chapter Markdown includes SQL, headings, image descriptions and link targets. It slightly favors Markdown over extracted PDF text. This is a scale check, not a reading-time estimate.
+| Chapter | Figures |
+|---|---:|
+| [Fact tables and grain](chapters/01-grain.md) | 3 |
+| [Allocating cash to recordings](chapters/02-cash.md) | 3 |
+| [Run-length encoding](chapters/03-video.md) | 15 |
+| [Slowly changing dimensions](chapters/04-history.md) | 3 |
+| [Joining orders and payments](chapters/05-joins.md) | 5 |
+| [Event time and processing time](chapters/06-time.md) | 3 |
+| [Idempotent pipelines](chapters/07-replay.md) | 4 |
+| [Backfills and dependencies](chapters/08-backfills.md) | 4 |
+| [Partitioning and data skew](chapters/09-partitions.md) | 3 |
+| [Query cost and pruning](chapters/10-cost.md) | 3 |
+| [Document layout and OCR](chapters/11-layout.md) | 3 |
+| [Matching supplier records](chapters/12-entities.md) | 3 |
+| [Search results and inventory counts](chapters/13-inventory.md) | 5 |
+| [Precision and recall](chapters/14-evaluation.md) | 4 |
+| [Reviewing a coding agent’s changes](chapters/15-permissions.md) | 3 |
+| [Reading a distributed trace](chapters/16-traces.md) | 3 |
+| [Write, audit, publish](chapters/17-release.md) | 4 |
+| [Measuring return visits](chapters/18-feedback.md) | 3 |
 
-| Vidya topic | Tokens | Figures |
-|---|---:|---:|
-| [Fact tables and grain](chapters/01-grain.md) | 203 | 1 |
-| [Many-to-many relationships](chapters/02-cash.md) | 241 | 1 |
-| [Run-length encoding](chapters/03-video.md) | 2,651 | 15 |
-| [Slowly changing dimensions](chapters/04-history.md) | 214 | 1 |
-| [Join cardinality](chapters/05-joins.md) | 221 | 1 |
-| [Event time and processing time](chapters/06-time.md) | 194 | 1 |
-| [Idempotent pipelines](chapters/07-replay.md) | 230 | 1 |
-| [Backfills and dependencies](chapters/08-backfills.md) | 227 | 1 |
-| [Partitioning and data skew](chapters/09-partitions.md) | 193 | 1 |
-| [Query cost and pruning](chapters/10-cost.md) | 226 | 1 |
-| [Document layout and OCR](chapters/11-layout.md) | 194 | 1 |
-| [Entity resolution](chapters/12-entities.md) | 217 | 1 |
-| [Retrieval and aggregation](chapters/13-inventory.md) | 255 | 1 |
-| [Precision and recall](chapters/14-evaluation.md) | 203 | 1 |
-| [Agent permissions](chapters/15-permissions.md) | 178 | 1 |
-| [Distributed tracing](chapters/16-traces.md) | 198 | 1 |
-| [Write-audit-publish](chapters/17-release.md) | 178 | 1 |
-| [Feedback and evaluation bias](chapters/18-feedback.md) | 193 | 1 |
-
-Run-length encoding reaches about 74% of the reference median by this rough measure. The other topics are worked lessons. The most important gap is that each short lesson still uses a single diagram. A full chapter should let a reader watch the same objects move across several figures, change a rule and reconstruct the result.
+A useful reader test is to stop before the query and predict the next row. Then change one assumption. Ask the reader to point to the first part of the picture that changes and explain why.

@@ -2,15 +2,29 @@
 
 # 9　Partitioning and data skew
 
-## Hot partitions
+## The last busy worker
 
-A billion observations arrive. One customer produced 900 million. Ten workers split the job by customer. How much work must the busiest worker perform even if every other customer lands elsewhere?
+Ten workers start a billion-row export together. Nine finish in time for lunch. One is still working at dinner. The job planner promised a hundred million rows per worker.
 
-![1,000 M rows → 900 M hot, 100 M other → 10 workers](../figures/09-partitions.svg)
+The planner divided the total by ten. The program divided the records by customer. One customer sent 900 million rows.
 
-An even division predicts 100 million rows per worker. The hot customer alone forces one worker to process at least nine times that average. Averages conceal the last worker that everyone waits for.
+![One worker has 900 million rows. The others split 100 million equally. The average is 100 million.](../figures/09-partitions-1.svg)
 
-## Partial aggregates
+## The busiest worker sets the pace
+
+The picture gives the largest customer a worker to itself. Even in this favorable arrangement, that worker gets nine times the average. If every worker processes a million rows a minute and there’s no overhead, the job takes at least 900 minutes.
+
+Double the number of workers. What happens to that lower bound? As long as one customer has to stay together, the 900 million rows still go to one worker. This uneven distribution is called **skew**.
+
+## Splitting one customer
+
+The customer only wants a count of events. Number the large customer’s records and send successive records to three different groups in rotation. Each group counts locally. Now only three small answers need to meet.
+
+![Partial counts in millions, Group 1, Group 2, Group 3, 300, 300, 300, Combined, 300 × 3, 900](../figures/09-partitions-2.svg)
+
+The longest of these three tasks now takes 300 minutes at the same rate, assuming three available workers. Real jobs pay for reading, moving and combining the data. Measure those costs before promising a threefold speedup.
+
+## Combining counts
 
 ```sql
 WITH shards(customer, shard, millions) AS (
@@ -19,11 +33,11 @@ WITH shards(customer, shard, millions) AS (
 SELECT customer, SUM(millions) FROM shards GROUP BY customer ORDER BY customer;
 ```
 
-**Result**　900 million hot, 100 million other
+The results are 900 million for the large customer and 100 million for everyone else combined. Adding works because each event went to exactly one group.
 
-## Recap
+Change the question to “How many people watched?” and look at the names before adding.
 
-Split the hot key into independent subgroups, compute counts and add them. The toy query shows the merge step. Whether it runs faster depends on physical scheduling, shuffle cost and the extra aggregation.
+![Viewers by group, Group 1, Ana and Bo, 2, Group 2, Bo and Cy, 2, Together, Ana, Bo, Cy, 3](../figures/09-partitions-3.svg)
 
 ## Exercise
 

@@ -2,9 +2,9 @@
 
 # 3　Run-length encoding
 
-## From frames to observations
+## Finding the moment a filter changed
 
-A student remembers a demonstration where the instructor reversed a filter. The student wants to jump to the instant it changed. You have a recording, a transcript and a storage bill. Which parts of the video can you throw away?
+“I copied the query exactly. Why did my result change?” A student remembers the instructor reversing a filter halfway through the lesson. She wants to replay the second when the sign flipped. You have a recording, a transcript and a storage bill. Which parts of the video can you throw away?
 
 By the end of this chapter you’ll be able to encode repeated observations, recover a screen at a given time and calculate when the extra bookkeeping costs more than it saves. Along the way we’ll use a trick from the course’s sports data lab. Finding a player’s streak of active seasons turns out to be the same problem as finding an uninterrupted stretch of identical screens.
 
